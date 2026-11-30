@@ -480,13 +480,15 @@ def match_note(question_id, reference):
                           "Add ", "Calculate ")) or ", calculate " in prompt:
         return ("Your result is a new column or calculation; the table above "
                 "is only a summary to check it. Your layout may look "
-                "different – the values and counts should match.")
+                "different, unless stated otherwise in the question – the values "
+                "and counts should match.")
     if reference.get("values") and reference.get("row_count") == 1:
         return ("The numbers should match (small rounding differences are "
-                "fine). How you get there is up to you.")
-    text = ("The values should match. Your table may look different: column "
-            "names, extra columns, rounding, and the order of rows where the "
-            "task does not ask for one")
+                "fine). How you get there is up to you, unless stated otherwise "
+                "in the question.")
+    text = ("The values should match. Unless stated otherwise in the question, "
+            "your table may look different: column names, extra columns, "
+            "rounding and the order of rows")
     if not sql:
         text += "; a PivotTable may also add totals or show the groups as columns"
     return text + "."
