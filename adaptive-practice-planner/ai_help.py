@@ -6,17 +6,21 @@ Without a key the app falls back to "copy the prompt for your own AI".
 """
 
 import os
-import re
 
 import requests
 import streamlit as st
 
 API = "https://generativelanguage.googleapis.com/v1beta"
-# Preferred model; if Google retires it, the app picks the newest Flash
-# model the key can use (see _pick_model).
-DEFAULT_MODEL = "gemini-3.5-flash"
+# Models in the order they are tried: a fast one first, then others in case
+# it is overloaded, out of quota or retired. GEMINI_MODEL goes first if set.
+MODELS = (
+    "gemini-3.5-flash-lite",
+    "gemini-3-flash-preview",
+    "gemini-flash-lite-latest",
+    "gemini-flash-latest",
+)
 MAX_CALLS_PER_SESSION = 40
-TIMEOUT_SECONDS = 60
+TIMEOUT_SECONDS = 15    # per model
 
 SYSTEM_TUTOR = (
     "You are a patient tutor for university students practising Excel, "
@@ -43,44 +47,31 @@ def available():
     return bool(api_key())
 
 
-def _version(name):
-    """Sort key: numbers in the model name, e.g. gemini-3.5-flash -> (3, 5)."""
-    return tuple(int(n) for n in re.findall(r"\d+", name))
+def models_to_try():
+    preferred = _secret("GEMINI_MODEL")
+    return list(dict.fromkeys(([preferred] if preferred else []) + list(MODELS)))
 
 
-@st.cache_data(ttl=3600, show_spinner=False)
-def _pick_model(key_fingerprint, preferred):
-    """The preferred model if the key can use it, else the newest Flash."""
-    del key_fingerprint  # only part of the cache key
+def _ask_model(model, key, body):
+    """(answer, problem) of one model; exactly one is None."""
     try:
-        response = requests.get(
-            f"{API}/models", headers={"x-goog-api-key": api_key()},
-            params={"pageSize": 200}, timeout=TIMEOUT_SECONDS,
+        response = requests.post(
+            f"{API}/models/{model}:generateContent",
+            headers={"x-goog-api-key": key}, json=body,
+            timeout=TIMEOUT_SECONDS,
         )
-        response.raise_for_status()
-        models = response.json().get("models", [])
-    except Exception:
-        return preferred
-    names = [
-        m["name"].removeprefix("models/") for m in models
-        if "generateContent" in m.get("supportedGenerationMethods", [])
-    ]
-    if preferred in names:
-        return preferred
-    skip = ("lite", "image", "tts", "audio", "live", "embedding", "vision")
-    flash = [n for n in names
-             if "flash" in n and not any(word in n for word in skip)]
-    stable = [n for n in flash if "preview" not in n and "exp" not in n]
-    candidates = stable or flash
-    if not candidates:
-        return preferred
-    return max(candidates, key=_version)
-
-
-def model_name():
-    preferred = _secret("GEMINI_MODEL") or DEFAULT_MODEL
-    key = api_key() or ""
-    return _pick_model(key[-6:], preferred)
+    except requests.RequestException:
+        return None, "no connection"
+    if response.status_code != 200:
+        return None, response.status_code
+    try:
+        candidate = response.json()["candidates"][0]
+        parts = candidate.get("content", {}).get("parts", [])
+        text = "".join(p.get("text", "") for p in parts
+                       if not p.get("thought")).strip()
+    except (ValueError, KeyError, IndexError):
+        text = ""
+    return (text, None) if text else (None, "empty")
 
 
 def ask(prompt):
@@ -102,38 +93,25 @@ def ask(prompt):
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
         "generationConfig": {"temperature": 0.4, "maxOutputTokens": 4096},
     }
-    try:
-        response = requests.post(
-            f"{API}/models/{model_name()}:generateContent",
-            headers={"x-goog-api-key": key},
-            json=body,
-            timeout=TIMEOUT_SECONDS,
-        )
-    except requests.RequestException:
-        return None, "AI help is unavailable right now (no connection). Try again in a moment."
+    problems = []
+    for model in models_to_try():
+        answer, problem = _ask_model(model, key, body)
+        if answer:
+            return answer, None
+        problems.append(problem)
+        if problem in (400, 401, 403):  # wrong key or request: no use retrying
+            break
 
-    if response.status_code == 429:
+    if 429 in problems:
         return None, (
             "AI help is busy right now – the free limit was reached. Try "
             "again in a minute, or copy the prompt into your own AI below."
         )
-    if response.status_code == 404:
-        _pick_model.clear()  # the model was retired; pick again next time
-        return None, "AI help is being updated. Please try again."
-    if response.status_code != 200:
-        return None, f"AI help is unavailable right now (error {response.status_code})."
-
-    try:
-        data = response.json()
-        candidate = data["candidates"][0]
-        parts = candidate.get("content", {}).get("parts", [])
-        text = "".join(p.get("text", "") for p in parts
-                       if not p.get("thought")).strip()
-    except (ValueError, KeyError, IndexError):
-        text = ""
-    if not text:
-        return None, "The AI did not return an answer. Please try again."
-    return text, None
+    return None, (
+        "AI help is unavailable right now "
+        f"({problems[-1] if problems else 'no model'}). Try again in a moment, "
+        "or copy the prompt into your own AI below."
+    )
 
 
 def render_answer(state_key):
