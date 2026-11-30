@@ -281,7 +281,7 @@ Nothing is saved to your progress until you click **Submit my results**.
                 lines += ["", "One correct solution:", reference["solution_sql"]]
             if reference.get("kind") == "result":
                 from question_help import _expected_summary
-                lines += ["", "Correct result: " + _expected_summary(reference)]
+                lines += ["", "One correct result (other layouts are fine if the values agree): " + _expected_summary(reference)]
         else:
             table = "\n".join(
                 f"{c.get('parameter', '')} {c.get('term')}: estimate "

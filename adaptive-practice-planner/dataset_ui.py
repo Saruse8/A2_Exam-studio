@@ -9,13 +9,13 @@ from exam_datasets import BASE, DATASET_FILES, question_context
 
 
 @st.cache_data
-def _question_lookup():
+def question_lookup():
     questions = json.loads((BASE / "questions.json").read_text(encoding="utf-8"))
     return {q["id"]: q for q in questions}
 
 
 def context_text(question):
-    return question_context(question, _question_lookup())
+    return question_context(question, question_lookup())
 
 
 def render_context(question):

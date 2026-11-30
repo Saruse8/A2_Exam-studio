@@ -18,12 +18,12 @@ from pathlib import Path
 import streamlit as st
 
 import ai_help
-from dataset_ui import context_text
+from dataset_ui import context_text, question_lookup
 
 BASE = Path(__file__).resolve().parent
 REFERENCE_FILE = BASE / "reference_answers.json"
 HELP_RATING = "Solved with help"
-HINT_LABELS = ["What to think about", "Which tools", "Skeleton"]
+HINT_LABELS = ["What to think about", "Which tools", "Skeleton of one way"]
 
 
 # ---------------------------------------------------------------------
@@ -248,8 +248,9 @@ def dm_ai_prompt(question, reference, attempt, hints_seen, output=""):
     if output.strip():
         lines += ["", "The output I'm getting:", output.strip()]
     if reference and reference.get("kind") == "result":
-        lines += ["", "Expected result, for checking only (do not reveal how "
-                  "to get it): " + _expected_summary(reference)]
+        lines += ["", "One correct result, for checking only (do not reveal how "
+                  "to get it; other approaches and layouts are also correct if "
+                  "the values agree): " + _expected_summary(reference)]
     if hints_seen:
         lines += ["", "Hints I have already seen:"] + [f"- {h}" for h in hints_seen]
     return "\n".join(lines)
@@ -315,7 +316,8 @@ def _render_help_panel(question_id, hints, prompt_builder, rating_key, key,
             st.caption(
                 "Try on your own first. Using a hint, AI or the solution "
                 "counts as help – your rating is set to *Solved with help* "
-                "(you can still change it)."
+                "(you can still change it). The hints show one way; others "
+                "can be just as correct."
             )
         for index in range(min(level, len(hints))):
             st.write(f"**Hint {index + 1} · {HINT_LABELS[index]}**")
@@ -469,6 +471,27 @@ def render_di_solution(question, rating_key=None, key="di"):
                 st.write(paragraph)
 
 
+def match_note(question_id, reference):
+    """What has to match and what may differ."""
+    question = question_lookup().get(question_id) or {}
+    sql = question.get("subject") == "SQL"
+    prompt = question.get("prompt", "")
+    if prompt.startswith(("Create a column", "From the extracted suffix, create",
+                          "Add ", "Calculate ")) or ", calculate " in prompt:
+        return ("Your result is a new column or calculation; the table above "
+                "is only a summary to check it. Your layout may look "
+                "different – the values and counts should match.")
+    if reference.get("values") and reference.get("row_count") == 1:
+        return ("The numbers should match (small rounding differences are "
+                "fine). How you get there is up to you.")
+    text = ("The values should match. Your table may look different: column "
+            "names, extra columns, rounding, and the order of rows where the "
+            "task does not ask for one")
+    if not sql:
+        text += "; a PivotTable may also add totals or show the groups as columns"
+    return text + "."
+
+
 def render_dm_check(question_id, key="dm", rating_key=None, label_suffix=""):
     """expected result of an Excel/SQL question, to check before rating.
 
@@ -480,9 +503,9 @@ def render_dm_check(question_id, key="dm", rating_key=None, label_suffix=""):
     # A key per question: the panel starts collapsed for every new question.
     with st.expander(f"Check your result{label_suffix}",
                      key=f"{key}_check_exp_{question_id}"):
-        st.caption("Compare with your own result **before** you rate yourself. "
-                   "Your query or formula may look different – what has to "
-                   "match is the result.")
+        st.caption("**One possible solution.** There is often more than one "
+                   "correct way (formulas or a PivotTable, different SQL). "
+                   "Compare **before** you rate yourself.")
         if reference.get("kind") == "open":
             st.info(reference.get("note", "Open question – no single result."))
             return
@@ -495,9 +518,13 @@ def render_dm_check(question_id, key="dm", rating_key=None, label_suffix=""):
             help="Viewing the solution counts as help.",
         ):
             st.code(reference["solution_sql"], language="sql")
-        for variant in reference.get("variants") or [reference]:
+        variants = reference.get("variants") or [reference]
+        if len(variants) > 1:
+            st.write("Both of these results are correct:")
+        for variant in variants:
             if variant.get("label"):
                 st.write(f"**{variant['label']}**")
             _render_result(variant)
+        st.caption(match_note(question_id, reference))
         if reference.get("note"):
             st.caption("" + reference["note"])

@@ -2982,44 +2982,91 @@
    "Use: a lookup with two conditions (PreparerID AND BusinessUnitID); IDs with a single row apply to all units.",
    "=XLOOKUP(1, (PreparerInfo[PreparerID]=[@PreparerID])*(PreparerInfo[BusinessUnitID]=[@BusinessUnitID]), PreparerInfo[PreparerName], <fallback lookup by PreparerID only>)"
   ],
-  "columns": [
-   "PreparerName",
-   "lines"
-  ],
-  "row_count": 12,
-  "rows": [
-   [
-    "Alexander Knox|Assistant Manager",
-    40
-   ],
-   [
-    "Brian Gibson|Assistant Manager",
-    14
-   ],
-   [
-    "Carolyn Slater|Food Operations Manager",
-    182
-   ],
-   [
-    "David Brown|Accounting Manager",
-    11
-   ],
-   [
-    "Elizabeth Rees|Food Operations Manager",
-    158
-   ],
-   [
-    "GUESTSYS",
-    82
-   ],
-   [
-    "Gavin McGrath|Dining Commons Manager",
-    16
-   ],
-   [
-    "POS",
-    56
-   ]
+  "variants": [
+   {
+    "columns": [
+     "PreparerName",
+     "lines"
+    ],
+    "row_count": 12,
+    "rows": [
+     [
+      "Alexander Knox|Assistant Manager",
+      40
+     ],
+     [
+      "Brian Gibson|Assistant Manager",
+      14
+     ],
+     [
+      "Carolyn Slater|Food Operations Manager",
+      182
+     ],
+     [
+      "David Brown|Accounting Manager",
+      11
+     ],
+     [
+      "Elizabeth Rees|Food Operations Manager",
+      158
+     ],
+     [
+      "GUESTSYS",
+      82
+     ],
+     [
+      "Gavin McGrath|Dining Commons Manager",
+      16
+     ],
+     [
+      "POS",
+      56
+     ]
+    ],
+    "label": "Option 1 – ID and business unit; where that has no match, the ID alone"
+   },
+   {
+    "columns": [
+     "PreparerName",
+     "lines"
+    ],
+    "row_count": 13,
+    "rows": [
+     [
+      "(blank)",
+      148
+     ],
+     [
+      "Alexander Knox|Assistant Manager",
+      40
+     ],
+     [
+      "Brian Gibson|Assistant Manager",
+      14
+     ],
+     [
+      "Carolyn Slater|Food Operations Manager",
+      182
+     ],
+     [
+      "David Brown|Accounting Manager",
+      3
+     ],
+     [
+      "Elizabeth Rees|Food Operations Manager",
+      158
+     ],
+     [
+      "GUESTSYS",
+      82
+     ],
+     [
+      "Gavin McGrath|Dining Commons Manager",
+      16
+     ]
+    ],
+    "label": "Option 2 – always ID and business unit: 148 lines stay without a name (#N/A in Excel, shown as blank)"
+   }
   ],
   "kind": "result"
  },
@@ -3521,44 +3568,91 @@
    "Use: PivotTable or COUNTIF.",
    "PivotTable → Rows: PreparerName → Values: Count of JENumber"
   ],
-  "columns": [
-   "PreparerName",
-   "lines"
-  ],
-  "row_count": 12,
-  "rows": [
-   [
-    "Alexander Knox|Assistant Manager",
-    40
-   ],
-   [
-    "Brian Gibson|Assistant Manager",
-    14
-   ],
-   [
-    "Carolyn Slater|Food Operations Manager",
-    182
-   ],
-   [
-    "David Brown|Accounting Manager",
-    11
-   ],
-   [
-    "Elizabeth Rees|Food Operations Manager",
-    158
-   ],
-   [
-    "GUESTSYS",
-    82
-   ],
-   [
-    "Gavin McGrath|Dining Commons Manager",
-    16
-   ],
-   [
-    "POS",
-    56
-   ]
+  "variants": [
+   {
+    "columns": [
+     "PreparerName",
+     "lines"
+    ],
+    "row_count": 12,
+    "rows": [
+     [
+      "Alexander Knox|Assistant Manager",
+      40
+     ],
+     [
+      "Brian Gibson|Assistant Manager",
+      14
+     ],
+     [
+      "Carolyn Slater|Food Operations Manager",
+      182
+     ],
+     [
+      "David Brown|Accounting Manager",
+      11
+     ],
+     [
+      "Elizabeth Rees|Food Operations Manager",
+      158
+     ],
+     [
+      "GUESTSYS",
+      82
+     ],
+     [
+      "Gavin McGrath|Dining Commons Manager",
+      16
+     ],
+     [
+      "POS",
+      56
+     ]
+    ],
+    "label": "Option 1 – ID and business unit; where that has no match, the ID alone"
+   },
+   {
+    "columns": [
+     "PreparerName",
+     "lines"
+    ],
+    "row_count": 13,
+    "rows": [
+     [
+      "(blank)",
+      148
+     ],
+     [
+      "Alexander Knox|Assistant Manager",
+      40
+     ],
+     [
+      "Brian Gibson|Assistant Manager",
+      14
+     ],
+     [
+      "Carolyn Slater|Food Operations Manager",
+      182
+     ],
+     [
+      "David Brown|Accounting Manager",
+      3
+     ],
+     [
+      "Elizabeth Rees|Food Operations Manager",
+      158
+     ],
+     [
+      "GUESTSYS",
+      82
+     ],
+     [
+      "Gavin McGrath|Dining Commons Manager",
+      16
+     ]
+    ],
+    "label": "Option 2 – always ID and business unit: 148 lines stay without a name (#N/A in Excel, shown as blank)"
+   }
   ],
   "kind": "result"
  },
@@ -3570,44 +3664,91 @@
    "Use: PivotTable with a filter, or SUMIFS + SORT.",
    "PivotTable → Filter: Debit > 0 → Rows: PreparerName → Values: Sum of Debit → Sort Z→A"
   ],
-  "columns": [
-   "PreparerName",
-   "total_debit"
-  ],
-  "row_count": 12,
-  "rows": [
-   [
-    "Victoria Simpson|Accounting Manager",
-    276496.34
-   ],
-   [
-    "GUESTSYS",
-    264622.75
-   ],
-   [
-    "David Brown|Accounting Manager",
-    186547.31
-   ],
-   [
-    "Carolyn Slater|Food Operations Manager",
-    155014.65
-   ],
-   [
-    "Yvonne Chapman|Catering Manager",
-    106503.97
-   ],
-   [
-    "Elizabeth Rees|Food Operations Manager",
-    49567.17
-   ],
-   [
-    "Alexander Knox|Assistant Manager",
-    43752.53
-   ],
-   [
-    "Brian Gibson|Assistant Manager",
-    28098.66
-   ]
+  "variants": [
+   {
+    "columns": [
+     "PreparerName",
+     "total_debit"
+    ],
+    "row_count": 12,
+    "rows": [
+     [
+      "Victoria Simpson|Accounting Manager",
+      276496.34
+     ],
+     [
+      "GUESTSYS",
+      264622.75
+     ],
+     [
+      "David Brown|Accounting Manager",
+      186547.31
+     ],
+     [
+      "Carolyn Slater|Food Operations Manager",
+      155014.65
+     ],
+     [
+      "Yvonne Chapman|Catering Manager",
+      106503.97
+     ],
+     [
+      "Elizabeth Rees|Food Operations Manager",
+      49567.17
+     ],
+     [
+      "Alexander Knox|Assistant Manager",
+      43752.53
+     ],
+     [
+      "Brian Gibson|Assistant Manager",
+      28098.66
+     ]
+    ],
+    "label": "Option 1 – ID and business unit; where that has no match, the ID alone"
+   },
+   {
+    "columns": [
+     "PreparerName",
+     "total_debit"
+    ],
+    "row_count": 13,
+    "rows": [
+     [
+      "(blank)",
+      466967.38
+     ],
+     [
+      "GUESTSYS",
+      264622.75
+     ],
+     [
+      "Carolyn Slater|Food Operations Manager",
+      155014.65
+     ],
+     [
+      "Elizabeth Rees|Food Operations Manager",
+      49567.17
+     ],
+     [
+      "Alexander Knox|Assistant Manager",
+      43752.53
+     ],
+     [
+      "David Brown|Accounting Manager",
+      43426.26
+     ],
+     [
+      "Victoria Simpson|Accounting Manager",
+      39220.98
+     ],
+     [
+      "Brian Gibson|Assistant Manager",
+      28098.66
+     ]
+    ],
+    "label": "Option 2 – always ID and business unit: 148 lines stay without a name (#N/A in Excel, shown as blank)"
+   }
   ],
   "kind": "result"
  },
@@ -3864,44 +4005,91 @@
    "Use: PivotTable or SUMIFS.",
    "PivotTable → Rows: PreparerName → Values: Sum of Debit"
   ],
-  "columns": [
-   "PreparerName",
-   "total_debit"
-  ],
-  "row_count": 12,
-  "rows": [
-   [
-    "Alexander Knox|Assistant Manager",
-    43752.53
-   ],
-   [
-    "Brian Gibson|Assistant Manager",
-    28098.66
-   ],
-   [
-    "Carolyn Slater|Food Operations Manager",
-    155014.65
-   ],
-   [
-    "David Brown|Accounting Manager",
-    186547.31
-   ],
-   [
-    "Elizabeth Rees|Food Operations Manager",
-    49567.17
-   ],
-   [
-    "GUESTSYS",
-    264622.75
-   ],
-   [
-    "Gavin McGrath|Dining Commons Manager",
-    6112.54
-   ],
-   [
-    "POS",
-    2297.93
-   ]
+  "variants": [
+   {
+    "columns": [
+     "PreparerName",
+     "total_debit"
+    ],
+    "row_count": 12,
+    "rows": [
+     [
+      "Alexander Knox|Assistant Manager",
+      43752.53
+     ],
+     [
+      "Brian Gibson|Assistant Manager",
+      28098.66
+     ],
+     [
+      "Carolyn Slater|Food Operations Manager",
+      155014.65
+     ],
+     [
+      "David Brown|Accounting Manager",
+      186547.31
+     ],
+     [
+      "Elizabeth Rees|Food Operations Manager",
+      49567.17
+     ],
+     [
+      "GUESTSYS",
+      264622.75
+     ],
+     [
+      "Gavin McGrath|Dining Commons Manager",
+      6112.54
+     ],
+     [
+      "POS",
+      2297.93
+     ]
+    ],
+    "label": "Option 1 – ID and business unit; where that has no match, the ID alone"
+   },
+   {
+    "columns": [
+     "PreparerName",
+     "total_debit"
+    ],
+    "row_count": 13,
+    "rows": [
+     [
+      "(blank)",
+      466967.38
+     ],
+     [
+      "Alexander Knox|Assistant Manager",
+      43752.53
+     ],
+     [
+      "Brian Gibson|Assistant Manager",
+      28098.66
+     ],
+     [
+      "Carolyn Slater|Food Operations Manager",
+      155014.65
+     ],
+     [
+      "David Brown|Accounting Manager",
+      43426.26
+     ],
+     [
+      "Elizabeth Rees|Food Operations Manager",
+      49567.17
+     ],
+     [
+      "GUESTSYS",
+      264622.75
+     ],
+     [
+      "Gavin McGrath|Dining Commons Manager",
+      6112.54
+     ]
+    ],
+    "label": "Option 2 – always ID and business unit: 148 lines stay without a name (#N/A in Excel, shown as blank)"
+   }
   ],
   "kind": "result"
  },
@@ -3913,44 +4101,91 @@
    "Use: PivotTable or SUMIFS.",
    "PivotTable → Rows: PreparerName → Values: Sum of Credit"
   ],
-  "columns": [
-   "PreparerName",
-   "total_credit"
-  ],
-  "row_count": 12,
-  "rows": [
-   [
-    "Alexander Knox|Assistant Manager",
-    -43752.53
-   ],
-   [
-    "Brian Gibson|Assistant Manager",
-    -28098.66
-   ],
-   [
-    "Carolyn Slater|Food Operations Manager",
-    -155014.65
-   ],
-   [
-    "David Brown|Accounting Manager",
-    -186547.31
-   ],
-   [
-    "Elizabeth Rees|Food Operations Manager",
-    -49567.17
-   ],
-   [
-    "GUESTSYS",
-    -264622.75
-   ],
-   [
-    "Gavin McGrath|Dining Commons Manager",
-    -6112.54
-   ],
-   [
-    "POS",
-    -2297.93
-   ]
+  "variants": [
+   {
+    "columns": [
+     "PreparerName",
+     "total_credit"
+    ],
+    "row_count": 12,
+    "rows": [
+     [
+      "Alexander Knox|Assistant Manager",
+      -43752.53
+     ],
+     [
+      "Brian Gibson|Assistant Manager",
+      -28098.66
+     ],
+     [
+      "Carolyn Slater|Food Operations Manager",
+      -155014.65
+     ],
+     [
+      "David Brown|Accounting Manager",
+      -186547.31
+     ],
+     [
+      "Elizabeth Rees|Food Operations Manager",
+      -49567.17
+     ],
+     [
+      "GUESTSYS",
+      -264622.75
+     ],
+     [
+      "Gavin McGrath|Dining Commons Manager",
+      -6112.54
+     ],
+     [
+      "POS",
+      -2297.93
+     ]
+    ],
+    "label": "Option 1 – ID and business unit; where that has no match, the ID alone"
+   },
+   {
+    "columns": [
+     "PreparerName",
+     "total_credit"
+    ],
+    "row_count": 13,
+    "rows": [
+     [
+      "(blank)",
+      -463581.9
+     ],
+     [
+      "Alexander Knox|Assistant Manager",
+      -43752.53
+     ],
+     [
+      "Brian Gibson|Assistant Manager",
+      -28098.66
+     ],
+     [
+      "Carolyn Slater|Food Operations Manager",
+      -155014.65
+     ],
+     [
+      "David Brown|Accounting Manager",
+      -46811.74
+     ],
+     [
+      "Elizabeth Rees|Food Operations Manager",
+      -49567.17
+     ],
+     [
+      "GUESTSYS",
+      -264622.75
+     ],
+     [
+      "Gavin McGrath|Dining Commons Manager",
+      -6112.54
+     ]
+    ],
+    "label": "Option 2 – always ID and business unit: 148 lines stay without a name (#N/A in Excel, shown as blank)"
+   }
   ],
   "kind": "result"
  },
@@ -3962,44 +4197,91 @@
    "Use: PivotTable or SUMIFS.",
    "PivotTable → Rows: PreparerName → Values: Sum of Amount"
   ],
-  "columns": [
-   "PreparerName",
-   "total_amount"
-  ],
-  "row_count": 12,
-  "rows": [
-   [
-    "Alexander Knox|Assistant Manager",
-    0.0
-   ],
-   [
-    "Brian Gibson|Assistant Manager",
-    0.0
-   ],
-   [
-    "Carolyn Slater|Food Operations Manager",
-    0.0
-   ],
-   [
-    "David Brown|Accounting Manager",
-    0.0
-   ],
-   [
-    "Elizabeth Rees|Food Operations Manager",
-    0.0
-   ],
-   [
-    "GUESTSYS",
-    0.0
-   ],
-   [
-    "Gavin McGrath|Dining Commons Manager",
-    0.0
-   ],
-   [
-    "POS",
-    0.0
-   ]
+  "variants": [
+   {
+    "columns": [
+     "PreparerName",
+     "total_amount"
+    ],
+    "row_count": 12,
+    "rows": [
+     [
+      "Alexander Knox|Assistant Manager",
+      0.0
+     ],
+     [
+      "Brian Gibson|Assistant Manager",
+      0.0
+     ],
+     [
+      "Carolyn Slater|Food Operations Manager",
+      0.0
+     ],
+     [
+      "David Brown|Accounting Manager",
+      0.0
+     ],
+     [
+      "Elizabeth Rees|Food Operations Manager",
+      0.0
+     ],
+     [
+      "GUESTSYS",
+      0.0
+     ],
+     [
+      "Gavin McGrath|Dining Commons Manager",
+      0.0
+     ],
+     [
+      "POS",
+      0.0
+     ]
+    ],
+    "label": "Option 1 – ID and business unit; where that has no match, the ID alone"
+   },
+   {
+    "columns": [
+     "PreparerName",
+     "total_amount"
+    ],
+    "row_count": 13,
+    "rows": [
+     [
+      "(blank)",
+      3385.48
+     ],
+     [
+      "Alexander Knox|Assistant Manager",
+      0.0
+     ],
+     [
+      "Brian Gibson|Assistant Manager",
+      0.0
+     ],
+     [
+      "Carolyn Slater|Food Operations Manager",
+      0.0
+     ],
+     [
+      "David Brown|Accounting Manager",
+      -3385.48
+     ],
+     [
+      "Elizabeth Rees|Food Operations Manager",
+      0.0
+     ],
+     [
+      "GUESTSYS",
+      0.0
+     ],
+     [
+      "Gavin McGrath|Dining Commons Manager",
+      0.0
+     ]
+    ],
+    "label": "Option 2 – always ID and business unit: 148 lines stay without a name (#N/A in Excel, shown as blank)"
+   }
   ],
   "kind": "result"
  },

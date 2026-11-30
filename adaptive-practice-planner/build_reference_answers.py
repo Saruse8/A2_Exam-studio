@@ -120,6 +120,11 @@ def load_excel_db():
                       AND (prep.BusinessUnitID = je.BusinessUnitID
                            OR (SELECT COUNT(*) FROM prep p2
                                WHERE p2.PreparerID = je.PreparerID) = 1);
+    CREATE VIEW je_strict AS
+        SELECT je.*, prep.PreparerName
+        FROM je
+        LEFT JOIN prep ON prep.PreparerID = je.PreparerID
+                      AND prep.BusinessUnitID = je.BusinessUnitID;
     """)
     for table in ("codes3",):
         db.execute(f"""
@@ -784,6 +789,15 @@ def schema(db, tables=None):
     return "\n".join(lines)
 
 
+# 148 lines have a preparer whose business unit is not in PreparerInfo:
+# both ways of handling them are accepted.
+PREPARER_OPTIONS = (
+    ("Option 1 – ID and business unit; where that has no match, the ID alone",
+     "je_x"),
+    ("Option 2 – always ID and business unit: 148 lines stay without a name "
+     "(#N/A in Excel, shown as blank)", "je_strict"),
+)
+
 EXCEL_SCHEMA_TABLES = {
     "film": ["film"],
     "pay15": ["pay15"],
@@ -858,6 +872,12 @@ def main():
             entry["hints"] = sql_hints(sql)
         elif dataset == "codes":
             entry.update(run(excel_db, sql.replace("{t}", "codes3_x")))
+        elif dataset == "journal" and "PreparerName" in sql:
+            entry["variants"] = []
+            for label, table in PREPARER_OPTIONS:
+                result = run(excel_db, sql.replace("je_x", table))
+                result["label"] = label
+                entry["variants"].append(result)
         else:
             entry.update(run(excel_db, sql))
         entry["kind"] = "result"
