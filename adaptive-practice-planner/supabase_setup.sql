@@ -12,3 +12,6 @@ create table if not exists public.user_data (
 -- Only the app's server key (service_role) may read or write.
 -- With row level security on and no policies, the public anon key has no access.
 alter table public.user_data enable row level security;
+
+-- Needed when the project does not grant API access to new tables itself.
+grant select, insert, update on table public.user_data to service_role;
