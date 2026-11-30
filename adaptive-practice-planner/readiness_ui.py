@@ -105,13 +105,17 @@ def render_exam_outlook(ctx):
                   f"{outlook['dm_exams']} Data Manipulation exams. Data "
                   f"Interpretation: {pct(outlook['di_solved_share'])}."),
         )
-        text = ("It depends on the exam you draw: about "
-                f"{outlook['dm_hard'] * DM_QUESTIONS:.0f} of {DM_QUESTIONS} in "
-                "the hardest one for you, "
-                f"{outlook['dm_easy'] * DM_QUESTIONS:.0f} of {DM_QUESTIONS} in "
-                "the easiest. Estimates can be one question off.")
+        low = round(outlook["dm_hard"] * DM_QUESTIONS)
+        high = round(outlook["dm_easy"] * DM_QUESTIONS)
+        if low == high:
+            text = "About the same in every exam. "
+        else:
+            text = (f"Depending on which exam you get: {low} to {high} of "
+                    f"{DM_QUESTIONS} Data Manipulation questions. ")
+        text += "The estimate can be off by one question."
         if estimate_quality(answers) == "rough":
-            text += f" Rough: only {answers} answers so far."
+            text += (f" Based on only {answers} answers – it gets more "
+                     "accurate as you practise.")
         st.caption(text)
         if outlook["wins"]:
             st.write("**Biggest wins** – questions that are in many exams "
