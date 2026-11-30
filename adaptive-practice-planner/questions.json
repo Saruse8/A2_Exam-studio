@@ -1,0 +1,5330 @@
+[
+  {
+    "id": "Q001",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Import the permit data into Excel. Explain how you would handle dates and numbers from a country whose conventions differ from your computer’s defaults.",
+    "topics": [
+      "import"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q002",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Show shooting permits in Brooklyn, with the earliest start dates first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q003",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Find the number of shooting permits in Brooklyn and the number of other permits in that borough.",
+    "topics": [
+      "conditional_count"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q004",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Show shooting-permit counts by Category for Brooklyn, with the largest counts first.",
+    "topics": [
+      "summary",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q005",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Show permit counts by EventType and Category for Brooklyn.",
+    "topics": [
+      "summary",
+      "two_dimensions"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q006",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Find the average duration in hours of shooting permits in Brooklyn.",
+    "topics": [
+      "date_arithmetic",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q007",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Show shooting permits in Brooklyn lasting longer than 24 hours, longest first.",
+    "topics": [
+      "date_arithmetic",
+      "sort"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q008",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Count shooting permits in Brooklyn with BROADWAY anywhere in ParkingHeld, ignoring case.",
+    "topics": [
+      "text_filter",
+      "count"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q009",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Find the number of shooting permits that started in 2014.",
+    "topics": [
+      "date_filter",
+      "count"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q010",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Find the average lead time in days between EnteredOn and StartDateTime for shooting permits starting in 2014.",
+    "topics": [
+      "date_arithmetic",
+      "aggregate"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q011",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Rank boroughs by the number of shooting permits starting in 2014.",
+    "topics": [
+      "summary",
+      "ranking"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q012",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Show permit counts by EventType, with the largest counts first.",
+    "topics": [
+      "summary",
+      "count"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q013",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Identify the most common EventType and show its record count.",
+    "topics": [
+      "aggregate",
+      "ranking"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q014",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Show shooting permits in Manhattan, with the earliest start dates first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q015",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Find the number of shooting permits in Manhattan and the number of other permits in that borough.",
+    "topics": [
+      "conditional_count"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q016",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Show shooting-permit counts by Category for Manhattan, with the largest counts first.",
+    "topics": [
+      "summary",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q017",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Show permit counts by EventType and Category for Manhattan.",
+    "topics": [
+      "summary",
+      "two_dimensions"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q018",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Find the average duration in hours of shooting permits in Manhattan.",
+    "topics": [
+      "date_arithmetic",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q019",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Show shooting permits in Manhattan lasting longer than 24 hours, longest first.",
+    "topics": [
+      "date_arithmetic",
+      "sort"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q020",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Count shooting permits in Manhattan with BROADWAY anywhere in ParkingHeld, ignoring case.",
+    "topics": [
+      "text_filter",
+      "count"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q021",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Find the number of shooting permits that started in 2015.",
+    "topics": [
+      "date_filter",
+      "count"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q022",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Find the average lead time in days between EnteredOn and StartDateTime for shooting permits starting in 2015.",
+    "topics": [
+      "date_arithmetic",
+      "aggregate"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q023",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Rank boroughs by the number of shooting permits starting in 2015.",
+    "topics": [
+      "summary",
+      "ranking"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q024",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Show permit counts by Borough, with the largest counts first.",
+    "topics": [
+      "summary",
+      "count"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q025",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Identify the most common Borough and show its record count.",
+    "topics": [
+      "aggregate",
+      "ranking"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q026",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Show shooting permits in Queens, with the earliest start dates first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q027",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Find the number of shooting permits in Queens and the number of other permits in that borough.",
+    "topics": [
+      "conditional_count"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q028",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Show shooting-permit counts by Category for Queens, with the largest counts first.",
+    "topics": [
+      "summary",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q029",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Show permit counts by EventType and Category for Queens.",
+    "topics": [
+      "summary",
+      "two_dimensions"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q030",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Find the average duration in hours of shooting permits in Queens.",
+    "topics": [
+      "date_arithmetic",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q031",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Show shooting permits in Queens lasting longer than 24 hours, longest first.",
+    "topics": [
+      "date_arithmetic",
+      "sort"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q032",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Count shooting permits in Queens with BROADWAY anywhere in ParkingHeld, ignoring case.",
+    "topics": [
+      "text_filter",
+      "count"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q033",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Find the number of shooting permits that started in 2016.",
+    "topics": [
+      "date_filter",
+      "count"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q034",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Find the average lead time in days between EnteredOn and StartDateTime for shooting permits starting in 2016.",
+    "topics": [
+      "date_arithmetic",
+      "aggregate"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q035",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Rank boroughs by the number of shooting permits starting in 2016.",
+    "topics": [
+      "summary",
+      "ranking"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q036",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Show permit counts by Category, with the largest counts first.",
+    "topics": [
+      "summary",
+      "count"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q037",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Identify the most common Category and show its record count.",
+    "topics": [
+      "aggregate",
+      "ranking"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q038",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Show shooting permits in Bronx, with the earliest start dates first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q039",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Find the number of shooting permits in Bronx and the number of other permits in that borough.",
+    "topics": [
+      "conditional_count"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q040",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Show shooting-permit counts by Category for Bronx, with the largest counts first.",
+    "topics": [
+      "summary",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q041",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Show permit counts by EventType and Category for Bronx.",
+    "topics": [
+      "summary",
+      "two_dimensions"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q042",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Find the average duration in hours of shooting permits in Bronx.",
+    "topics": [
+      "date_arithmetic",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q043",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Show shooting permits in Bronx lasting longer than 24 hours, longest first.",
+    "topics": [
+      "date_arithmetic",
+      "sort"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q044",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Count shooting permits in Bronx with BROADWAY anywhere in ParkingHeld, ignoring case.",
+    "topics": [
+      "text_filter",
+      "count"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q045",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Find the number of shooting permits that started in 2017.",
+    "topics": [
+      "date_filter",
+      "count"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q046",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Find the average lead time in days between EnteredOn and StartDateTime for shooting permits starting in 2017.",
+    "topics": [
+      "date_arithmetic",
+      "aggregate"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q047",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Rank boroughs by the number of shooting permits starting in 2017.",
+    "topics": [
+      "summary",
+      "ranking"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q048",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Show permit counts by Country, with the largest counts first.",
+    "topics": [
+      "summary",
+      "count"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q049",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Identify the most common Country and show its record count.",
+    "topics": [
+      "aggregate",
+      "ranking"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q050",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Show shooting permits in Staten Island, with the earliest start dates first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q051",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Find the number of shooting permits in Staten Island and the number of other permits in that borough.",
+    "topics": [
+      "conditional_count"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q052",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Show shooting-permit counts by Category for Staten Island, with the largest counts first.",
+    "topics": [
+      "summary",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q053",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Show permit counts by EventType and Category for Staten Island.",
+    "topics": [
+      "summary",
+      "two_dimensions"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q054",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Find the average duration in hours of shooting permits in Staten Island.",
+    "topics": [
+      "date_arithmetic",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q055",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Show shooting permits in Staten Island lasting longer than 24 hours, longest first.",
+    "topics": [
+      "date_arithmetic",
+      "sort"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q056",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Count shooting permits in Staten Island with BROADWAY anywhere in ParkingHeld, ignoring case.",
+    "topics": [
+      "text_filter",
+      "count"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q057",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Find the average lead time in days for permits lasting longer than 12 hours.",
+    "topics": [
+      "date_arithmetic",
+      "aggregate"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q058",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Show permit counts by SubCategoryName, with the largest counts first.",
+    "topics": [
+      "summary",
+      "count"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q059",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Identify the most common SubCategoryName and show its record count.",
+    "topics": [
+      "aggregate",
+      "ranking"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q060",
+    "fileId": "film",
+    "subject": "Excel",
+    "course": "Excel Part 1",
+    "prompt": "Show permit counts by Borough and Country.",
+    "topics": [
+      "summary",
+      "two_dimensions"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q061",
+    "fileId": "codes",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Create a column containing only the plant number from the part of EmployeeCode after the dash, without the pay-frequency letters.",
+    "topics": [
+      "text_extraction",
+      "numeric_conversion"
+    ],
+    "seconds": 180,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q062",
+    "fileId": "codes",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Create a column showing “Below 5” when the extracted plant number is less than 5, and “5 or above” otherwise.",
+    "topics": [
+      "numeric_condition"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": [
+      "Q061"
+    ]
+  },
+  {
+    "id": "Q063",
+    "fileId": "codes",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Create a column showing “Below 10” when the extracted plant number is less than 10, and “10 or above” otherwise.",
+    "topics": [
+      "numeric_condition"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": [
+      "Q061"
+    ]
+  },
+  {
+    "id": "Q064",
+    "fileId": "codes",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Create a column showing “Below 15” when the extracted plant number is less than 15, and “15 or above” otherwise.",
+    "topics": [
+      "numeric_condition"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": [
+      "Q061"
+    ]
+  },
+  {
+    "id": "Q065",
+    "fileId": "codes",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Create a column showing “1–5” for extracted plant numbers from 1 to 5, “6–10” for 6 to 10, and “Above 10” for numbers greater than 10.",
+    "topics": [
+      "numeric_condition"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": [
+      "Q061"
+    ]
+  },
+  {
+    "id": "Q066",
+    "fileId": "codes",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Count how many extracted plant numbers are from 5 to 12 inclusive.",
+    "topics": [
+      "numeric_condition",
+      "count"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": [
+      "Q061"
+    ]
+  },
+  {
+    "id": "Q067",
+    "fileId": "codes",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Count how many extracted plant numbers are below 10 and how many are 10 or above.",
+    "topics": [
+      "numeric_condition",
+      "count"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": [
+      "Q061"
+    ]
+  },
+  {
+    "id": "Q068",
+    "fileId": "codes",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Show rows in the “10 or above” group, ordered by the extracted plant number.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": [
+      "Q063"
+    ]
+  },
+  {
+    "id": "Q069",
+    "fileId": "codes",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Create a column containing everything after the dash in EmployeeCode.",
+    "topics": [
+      "text_extraction"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q070",
+    "fileId": "codes",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "From the extracted suffix, create a column showing “Monthly” or “Weekly” according to the pay-frequency letters.",
+    "topics": [
+      "text_extraction",
+      "classification"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": [
+      "Q069"
+    ]
+  },
+  {
+    "id": "Q071",
+    "fileId": "codes",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Show employee counts for the Monthly and Weekly groups in the pay-frequency column.",
+    "topics": [
+      "classification",
+      "summary"
+    ],
+    "seconds": 150,
+    "prerequisiteIds": [
+      "Q070"
+    ]
+  },
+  {
+    "id": "Q072",
+    "fileId": "codes",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Show rows classified as Monthly in the pay-frequency column.",
+    "topics": [
+      "classification",
+      "filter"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": [
+      "Q070"
+    ]
+  },
+  {
+    "id": "Q073",
+    "fileId": "codes",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Show rows classified as Weekly in the pay-frequency column.",
+    "topics": [
+      "classification",
+      "filter"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": [
+      "Q070"
+    ]
+  },
+  {
+    "id": "Q074",
+    "fileId": "codes",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Show Monthly and Weekly employee counts by extracted plant number. Treat equal plant numbers as the same group across countries.",
+    "topics": [
+      "classification",
+      "summary"
+    ],
+    "seconds": 240,
+    "prerequisiteIds": [
+      "Q061",
+      "Q070"
+    ]
+  },
+  {
+    "id": "Q075",
+    "fileId": "codes",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "From the extracted suffix, create a column showing “One letter” for pay-frequency codes M/W and “Two letters” for Mo/We.",
+    "topics": [
+      "text_extraction",
+      "classification"
+    ],
+    "seconds": 150,
+    "prerequisiteIds": [
+      "Q069"
+    ]
+  },
+  {
+    "id": "Q076",
+    "fileId": "codes",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Using the extracted suffix, show separate employee counts for pay-frequency codes M, Mo, W and We.",
+    "topics": [
+      "text_extraction",
+      "summary"
+    ],
+    "seconds": 180,
+    "prerequisiteIds": [
+      "Q069"
+    ]
+  },
+  {
+    "id": "Q077",
+    "fileId": "journal",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Add GLAccountName and AccountType to the journal lines using the workbook’s reference information.",
+    "topics": [
+      "merge"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q078",
+    "fileId": "journal",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Add the business-unit name to the journal lines using the workbook’s reference information.",
+    "topics": [
+      "merge"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q079",
+    "fileId": "journal",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Add the source description to the journal lines using the workbook’s reference information.",
+    "topics": [
+      "merge"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q080",
+    "fileId": "journal",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Add the correct PreparerName to the journal lines using the workbook’s reference information.",
+    "topics": [
+      "merge",
+      "composite_matching"
+    ],
+    "seconds": 150,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q081",
+    "fileId": "journal",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Show total Debit by GLAccountName using the enriched journal lines.",
+    "topics": [
+      "summary",
+      "enriched_field"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": [
+      "Q077"
+    ]
+  },
+  {
+    "id": "Q082",
+    "fileId": "journal",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Show the number of journal lines by GLAccountName using the enriched journal lines.",
+    "topics": [
+      "count",
+      "enriched_field"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": [
+      "Q077"
+    ]
+  },
+  {
+    "id": "Q083",
+    "fileId": "journal",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Show total Debit by GLAccountName for lines with a positive Debit, largest total first, using the enriched journal lines.",
+    "topics": [
+      "filter",
+      "summary",
+      "enriched_field"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": [
+      "Q077"
+    ]
+  },
+  {
+    "id": "Q084",
+    "fileId": "journal",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Show total Credit by GLAccountName using the enriched journal lines.",
+    "topics": [
+      "summary",
+      "enriched_field"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": [
+      "Q077"
+    ]
+  },
+  {
+    "id": "Q085",
+    "fileId": "journal",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Show the number of journal lines by business-unit name using the enriched journal lines.",
+    "topics": [
+      "count",
+      "enriched_field"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": [
+      "Q078"
+    ]
+  },
+  {
+    "id": "Q086",
+    "fileId": "journal",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Show total Debit by business-unit name for lines with a positive Debit, largest total first, using the enriched journal lines.",
+    "topics": [
+      "filter",
+      "summary",
+      "enriched_field"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": [
+      "Q078"
+    ]
+  },
+  {
+    "id": "Q087",
+    "fileId": "journal",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Show total Amount by GLAccountName using the enriched journal lines.",
+    "topics": [
+      "summary",
+      "enriched_field"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": [
+      "Q077"
+    ]
+  },
+  {
+    "id": "Q088",
+    "fileId": "journal",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Show the number of journal lines by source description using the enriched journal lines.",
+    "topics": [
+      "count",
+      "enriched_field"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": [
+      "Q079"
+    ]
+  },
+  {
+    "id": "Q089",
+    "fileId": "journal",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Show total Debit by source description for lines with a positive Debit, largest total first, using the enriched journal lines.",
+    "topics": [
+      "filter",
+      "summary",
+      "enriched_field"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": [
+      "Q079"
+    ]
+  },
+  {
+    "id": "Q090",
+    "fileId": "journal",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Show total Debit by business-unit name using the enriched journal lines.",
+    "topics": [
+      "summary",
+      "enriched_field"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": [
+      "Q078"
+    ]
+  },
+  {
+    "id": "Q091",
+    "fileId": "journal",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Show the number of journal lines by PreparerName using the enriched journal lines.",
+    "topics": [
+      "count",
+      "enriched_field"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": [
+      "Q080"
+    ]
+  },
+  {
+    "id": "Q092",
+    "fileId": "journal",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Show total Debit by PreparerName for lines with a positive Debit, largest total first, using the enriched journal lines.",
+    "topics": [
+      "filter",
+      "summary",
+      "enriched_field"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": [
+      "Q080"
+    ]
+  },
+  {
+    "id": "Q093",
+    "fileId": "journal",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Show total Credit by business-unit name using the enriched journal lines.",
+    "topics": [
+      "summary",
+      "enriched_field"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": [
+      "Q078"
+    ]
+  },
+  {
+    "id": "Q094",
+    "fileId": "journal",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Show total Amount by business-unit name using the enriched journal lines.",
+    "topics": [
+      "summary",
+      "enriched_field"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": [
+      "Q078"
+    ]
+  },
+  {
+    "id": "Q095",
+    "fileId": "journal",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Show total Debit by source description using the enriched journal lines.",
+    "topics": [
+      "summary",
+      "enriched_field"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": [
+      "Q079"
+    ]
+  },
+  {
+    "id": "Q096",
+    "fileId": "journal",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Show total Credit by source description using the enriched journal lines.",
+    "topics": [
+      "summary",
+      "enriched_field"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": [
+      "Q079"
+    ]
+  },
+  {
+    "id": "Q097",
+    "fileId": "journal",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Show total Amount by source description using the enriched journal lines.",
+    "topics": [
+      "summary",
+      "enriched_field"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": [
+      "Q079"
+    ]
+  },
+  {
+    "id": "Q098",
+    "fileId": "journal",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Show total Debit by PreparerName using the enriched journal lines.",
+    "topics": [
+      "summary",
+      "enriched_field"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": [
+      "Q080"
+    ]
+  },
+  {
+    "id": "Q099",
+    "fileId": "journal",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Show total Credit by PreparerName using the enriched journal lines.",
+    "topics": [
+      "summary",
+      "enriched_field"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": [
+      "Q080"
+    ]
+  },
+  {
+    "id": "Q100",
+    "fileId": "journal",
+    "subject": "Excel",
+    "course": "Excel Part 2",
+    "prompt": "Show total Amount by PreparerName using the enriched journal lines.",
+    "topics": [
+      "summary",
+      "enriched_field"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": [
+      "Q080"
+    ]
+  },
+  {
+    "id": "Q101",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Import the payroll data into Excel. Explain how you would handle dates and numbers from a country whose conventions differ from your computer’s defaults.",
+    "topics": [
+      "import"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q102",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Create a column containing the three-digit job code from Job.",
+    "topics": [
+      "text_extraction",
+      "numeric_conversion"
+    ],
+    "seconds": 150,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q103",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Create a column showing “Below 5” when the extracted job code is numerically less than 5, and “5 or above” otherwise.",
+    "topics": [
+      "numeric_condition"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": [
+      "Q102"
+    ]
+  },
+  {
+    "id": "Q104",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Create a column showing “Below 8” when the extracted job code is numerically less than 8, and “8 or above” otherwise.",
+    "topics": [
+      "numeric_condition"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": [
+      "Q102"
+    ]
+  },
+  {
+    "id": "Q105",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Create a column showing “Below 10” when the extracted job code is numerically less than 10, and “10 or above” otherwise.",
+    "topics": [
+      "numeric_condition"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": [
+      "Q102"
+    ]
+  },
+  {
+    "id": "Q106",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Using the extracted job code, show the number of records in codes 001–004, 005–008 and 009–012.",
+    "topics": [
+      "numeric_condition",
+      "summary"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": [
+      "Q102"
+    ]
+  },
+  {
+    "id": "Q107",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Calculate total hours from Reg_Hrs and OT_Hrs.",
+    "topics": [
+      "calculation"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q108",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Using the calculated total hours, show records with more than 40 hours.",
+    "topics": [
+      "calculation",
+      "filter"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": [
+      "Q107"
+    ]
+  },
+  {
+    "id": "Q109",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Calculate gross wages from Reg_Pay and OT_Pay, and total hours from Reg_Hrs and OT_Hrs.",
+    "topics": [
+      "calculation"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q110",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Using the calculated gross wages and total hours, calculate gross wages per hour. Leave the result blank where total hours are zero.",
+    "topics": [
+      "calculation",
+      "rate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": [
+      "Q109"
+    ]
+  },
+  {
+    "id": "Q111",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Find the earliest and latest Pay_Date.",
+    "topics": [
+      "date_arithmetic"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q112",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Reg_Pay by Emp_No, largest totals first.",
+    "topics": [
+      "summary",
+      "ranking"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q113",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show records with Reg_Pay greater than zero, highest Reg_Pay first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q114",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Find the total and largest recorded value of Reg_Pay.",
+    "topics": [
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q115",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show the number of payroll records by Emp_No.",
+    "topics": [
+      "count",
+      "summary"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q116",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Reg_Hrs and OT_Hrs by Emp_No.",
+    "topics": [
+      "summary",
+      "two_measures"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q117",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Reg_Pay by Emp_No using only records with OT_Hrs greater than zero.",
+    "topics": [
+      "summary",
+      "filter"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q118",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show monthly totals of Reg_Pay using Pay_Date.",
+    "topics": [
+      "date_grouping",
+      "summary"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q119",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Reg_Pay by Job and Work_Div.",
+    "topics": [
+      "summary",
+      "two_dimensions"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q120",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Reg_Pay by Job, largest totals first.",
+    "topics": [
+      "summary",
+      "ranking"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q121",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show records with Reg_Hrs greater than zero, highest Reg_Hrs first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q122",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Find the total and largest recorded value of Reg_Hrs.",
+    "topics": [
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q123",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show the number of payroll records by Job.",
+    "topics": [
+      "count",
+      "summary"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q124",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Reg_Hrs and OT_Hrs by Job.",
+    "topics": [
+      "summary",
+      "two_measures"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q125",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Reg_Pay by Job using only records with OT_Hrs greater than zero.",
+    "topics": [
+      "summary",
+      "filter"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q126",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show monthly totals of OT_Pay using Pay_Date.",
+    "topics": [
+      "date_grouping",
+      "summary"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q127",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total OT_Pay by Job and Work_Div.",
+    "topics": [
+      "summary",
+      "two_dimensions"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q128",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Reg_Pay by Home_Div, largest totals first.",
+    "topics": [
+      "summary",
+      "ranking"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q129",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show records with OT_Hrs greater than zero, highest OT_Hrs first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q130",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Find the total and largest recorded value of OT_Hrs.",
+    "topics": [
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q131",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show the number of payroll records by Home_Div.",
+    "topics": [
+      "count",
+      "summary"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q132",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Reg_Hrs and OT_Hrs by Home_Div.",
+    "topics": [
+      "summary",
+      "two_measures"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q133",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Reg_Pay by Home_Div using only records with OT_Hrs greater than zero.",
+    "topics": [
+      "summary",
+      "filter"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q134",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show monthly totals of Reg_Hrs using Pay_Date.",
+    "topics": [
+      "date_grouping",
+      "summary"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q135",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Reg_Hrs by Job and Work_Div.",
+    "topics": [
+      "summary",
+      "two_dimensions"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q136",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Reg_Pay by Work_Div, largest totals first.",
+    "topics": [
+      "summary",
+      "ranking"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q137",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show records with Futa greater than zero, highest Futa first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q138",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Find the total and largest recorded value of Futa.",
+    "topics": [
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q139",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show the number of payroll records by Work_Div.",
+    "topics": [
+      "count",
+      "summary"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q140",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Reg_Hrs and OT_Hrs by Work_Div.",
+    "topics": [
+      "summary",
+      "two_measures"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q141",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Reg_Pay by Work_Div using only records with OT_Hrs greater than zero.",
+    "topics": [
+      "summary",
+      "filter"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q142",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show monthly totals of OT_Hrs using Pay_Date.",
+    "topics": [
+      "date_grouping",
+      "summary"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q143",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total OT_Hrs by Job and Work_Div.",
+    "topics": [
+      "summary",
+      "two_dimensions"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q144",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Reg_Hrs by Emp_No, largest totals first.",
+    "topics": [
+      "summary",
+      "ranking"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q145",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show records with Suta greater than zero, highest Suta first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q146",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Find the total and largest recorded value of Suta.",
+    "topics": [
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q147",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Reg_Hrs by Job, largest totals first.",
+    "topics": [
+      "summary",
+      "ranking"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q148",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show records with Work_Comp greater than zero, highest Work_Comp first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q149",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Find the total and largest recorded value of Work_Comp.",
+    "topics": [
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q150",
+    "fileId": "pay15",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Reg_Hrs by Home_Div, largest totals first.",
+    "topics": [
+      "summary",
+      "ranking"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q151",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Import the payroll data into Excel. Explain how you would handle dates and numbers from a country whose conventions differ from your computer’s defaults.",
+    "topics": [
+      "import"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q152",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Create a column containing the three-digit job code from Project.",
+    "topics": [
+      "text_extraction",
+      "numeric_conversion"
+    ],
+    "seconds": 150,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q153",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Create a column showing “Below 5” when the extracted job code is numerically less than 5, and “5 or above” otherwise.",
+    "topics": [
+      "numeric_condition"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": [
+      "Q152"
+    ]
+  },
+  {
+    "id": "Q154",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Create a column showing “Below 8” when the extracted job code is numerically less than 8, and “8 or above” otherwise.",
+    "topics": [
+      "numeric_condition"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": [
+      "Q152"
+    ]
+  },
+  {
+    "id": "Q155",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Create a column showing “Below 10” when the extracted job code is numerically less than 10, and “10 or above” otherwise.",
+    "topics": [
+      "numeric_condition"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": [
+      "Q152"
+    ]
+  },
+  {
+    "id": "Q156",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Using the extracted job code, show the number of records in codes 001–004, 005–008 and 009–012.",
+    "topics": [
+      "numeric_condition",
+      "summary"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": [
+      "Q152"
+    ]
+  },
+  {
+    "id": "Q157",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Calculate total hours from Hours and OT_Hours.",
+    "topics": [
+      "calculation"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q158",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Using the calculated total hours, show records with more than 40 hours.",
+    "topics": [
+      "calculation",
+      "filter"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": [
+      "Q157"
+    ]
+  },
+  {
+    "id": "Q159",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Using the calculated total hours, calculate Gross_Wages per hour. Leave the result blank where total hours are zero.",
+    "topics": [
+      "calculation",
+      "rate"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": [
+      "Q157"
+    ]
+  },
+  {
+    "id": "Q160",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Calculate total employee cost from Gross_Wages, SocSec_Medicare, FUTA, SUTA and Work_Comp.",
+    "topics": [
+      "calculation"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q161",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Gross_Wages by Employee_Number, largest totals first.",
+    "topics": [
+      "summary",
+      "ranking"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q162",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show records with Gross_Wages greater than zero, highest Gross_Wages first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q163",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Find the total and largest recorded value of Gross_Wages.",
+    "topics": [
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q164",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show the number of payroll records by Employee_Number.",
+    "topics": [
+      "count",
+      "summary"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q165",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Hours and OT_Hours by Employee_Number.",
+    "topics": [
+      "summary",
+      "two_measures"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q166",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Gross_Wages by Employee_Number using only records with OT_Hours greater than zero.",
+    "topics": [
+      "summary",
+      "filter"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q167",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Gross_Wages by Employee_Number and Project.",
+    "topics": [
+      "summary",
+      "two_dimensions"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q168",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Gross_Wages by Project, largest totals first.",
+    "topics": [
+      "summary",
+      "ranking"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q169",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show records with Hours greater than zero, highest Hours first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q170",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Find the total and largest recorded value of Hours.",
+    "topics": [
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q171",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show the number of payroll records by Project.",
+    "topics": [
+      "count",
+      "summary"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q172",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Hours and OT_Hours by Project.",
+    "topics": [
+      "summary",
+      "two_measures"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q173",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Gross_Wages by Project using only records with OT_Hours greater than zero.",
+    "topics": [
+      "summary",
+      "filter"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q174",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Hours by Employee_Number and Project.",
+    "topics": [
+      "summary",
+      "two_dimensions"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q175",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Gross_Wages by Employee_ID, largest totals first.",
+    "topics": [
+      "summary",
+      "ranking"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q176",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show records with OT_Hours greater than zero, highest OT_Hours first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q177",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Find the total and largest recorded value of OT_Hours.",
+    "topics": [
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q178",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show the number of payroll records by Employee_ID.",
+    "topics": [
+      "count",
+      "summary"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q179",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Hours and OT_Hours by Employee_ID.",
+    "topics": [
+      "summary",
+      "two_measures"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q180",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Gross_Wages by Employee_ID using only records with OT_Hours greater than zero.",
+    "topics": [
+      "summary",
+      "filter"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q181",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total OT_Hours by Employee_Number and Project.",
+    "topics": [
+      "summary",
+      "two_dimensions"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q182",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Gross_Wages by Employee_Name, largest totals first.",
+    "topics": [
+      "summary",
+      "ranking"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q183",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show records with FUTA greater than zero, highest FUTA first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q184",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Find the total and largest recorded value of FUTA.",
+    "topics": [
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q185",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show the number of payroll records by Employee_Name.",
+    "topics": [
+      "count",
+      "summary"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q186",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Hours and OT_Hours by Employee_Name.",
+    "topics": [
+      "summary",
+      "two_measures"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q187",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Gross_Wages by Employee_Name using only records with OT_Hours greater than zero.",
+    "topics": [
+      "summary",
+      "filter"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q188",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Work_Comp by Employee_Number and Project.",
+    "topics": [
+      "summary",
+      "two_dimensions"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q189",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Hours by Employee_Number, largest totals first.",
+    "topics": [
+      "summary",
+      "ranking"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q190",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show records with SUTA greater than zero, highest SUTA first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q191",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Find the total and largest recorded value of SUTA.",
+    "topics": [
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q192",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Gross_Wages by Employee_Number for Project 15005.",
+    "topics": [
+      "summary",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q193",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Hours by Project, largest totals first.",
+    "topics": [
+      "summary",
+      "ranking"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q194",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show records with Work_Comp greater than zero, highest Work_Comp first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q195",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Find the total and largest recorded value of Work_Comp.",
+    "topics": [
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q196",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Hours by Employee_Number for Project 15005.",
+    "topics": [
+      "summary",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q197",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Hours by Employee_ID, largest totals first.",
+    "topics": [
+      "summary",
+      "ranking"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q198",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total OT_Hours by Employee_Number for Project 15005.",
+    "topics": [
+      "summary",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q199",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Hours by Employee_Name, largest totals first.",
+    "topics": [
+      "summary",
+      "ranking"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q200",
+    "fileId": "pay16",
+    "subject": "Excel",
+    "course": "Excel Part 3",
+    "prompt": "Show total Work_Comp by Employee_Number for Project 15005.",
+    "topics": [
+      "summary",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q201",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show song names and energy for songs with energy above 0.4, highest values first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q202",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Find the number of songs with energy above 0.4 and their average duration_ms.",
+    "topics": [
+      "filter",
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q203",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show artist_id and qualifying song count for songs with energy above 0.4, including only artists with at least two qualifying songs.",
+    "topics": [
+      "group_by",
+      "having",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q204",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show song names, artist names and energy for songs with energy above 0.4.",
+    "topics": [
+      "join",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q205",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show artist names and average energy using songs with energy above 0.4, including only artists with at least two qualifying songs.",
+    "topics": [
+      "join",
+      "group_by",
+      "having",
+      "filter"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q206",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Find the lowest, highest and average energy across all songs.",
+    "topics": [
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q207",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show the number of songs and average energy for each artist_id.",
+    "topics": [
+      "group_by",
+      "aggregate"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q208",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show artist names and average energy, highest averages first.",
+    "topics": [
+      "join",
+      "group_by",
+      "aggregate"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q209",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show artist names and average energy for artists with more than two songs.",
+    "topics": [
+      "join",
+      "group_by",
+      "having"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q210",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Find the number of songs containing feat. in their names and their average energy.",
+    "topics": [
+      "pattern_filter",
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q211",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show song and artist names for songs containing feat. in their names.",
+    "topics": [
+      "join",
+      "pattern_filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q212",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show song names and energy for songs with energy above 0.6, highest values first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q213",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Find the number of songs with energy above 0.6 and their average duration_ms.",
+    "topics": [
+      "filter",
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q214",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show artist_id and qualifying song count for songs with energy above 0.6, including only artists with at least two qualifying songs.",
+    "topics": [
+      "group_by",
+      "having",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q215",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show song names, artist names and energy for songs with energy above 0.6.",
+    "topics": [
+      "join",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q216",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show artist names and average energy using songs with energy above 0.6, including only artists with at least two qualifying songs.",
+    "topics": [
+      "join",
+      "group_by",
+      "having",
+      "filter"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q217",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Find the lowest, highest and average danceability across all songs.",
+    "topics": [
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q218",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show the number of songs and average danceability for each artist_id.",
+    "topics": [
+      "group_by",
+      "aggregate"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q219",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show artist names and average danceability, highest averages first.",
+    "topics": [
+      "join",
+      "group_by",
+      "aggregate"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q220",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show artist names and average danceability for artists with more than two songs.",
+    "topics": [
+      "join",
+      "group_by",
+      "having"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q221",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Find the number of songs containing love in their names and their average energy.",
+    "topics": [
+      "pattern_filter",
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q222",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show song and artist names for songs containing love in their names.",
+    "topics": [
+      "join",
+      "pattern_filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q223",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show song names and energy for songs with energy above 0.8, highest values first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q224",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Find the number of songs with energy above 0.8 and their average duration_ms.",
+    "topics": [
+      "filter",
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q225",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show artist_id and the number of songs with energy above 0.8 for each qualifying artist.",
+    "topics": [
+      "group_by",
+      "filter"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q226",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show song names, artist names and energy for songs with energy above 0.8.",
+    "topics": [
+      "join",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q227",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show artist names and average energy using their songs with energy above 0.8.",
+    "topics": [
+      "join",
+      "group_by",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q228",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Find the lowest, highest and average tempo across all songs.",
+    "topics": [
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q229",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show the number of songs and average tempo for each artist_id.",
+    "topics": [
+      "group_by",
+      "aggregate"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q230",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show artist names and average tempo, highest averages first.",
+    "topics": [
+      "join",
+      "group_by",
+      "aggregate"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q231",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show artist names and average tempo for artists with more than two songs.",
+    "topics": [
+      "join",
+      "group_by",
+      "having"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q232",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Find the number of songs containing night in their names and their average energy.",
+    "topics": [
+      "pattern_filter",
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q233",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show song and artist names for songs containing night in their names.",
+    "topics": [
+      "join",
+      "pattern_filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q234",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show song names and danceability for songs with danceability above 0.4, highest values first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q235",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Find the number of songs with danceability above 0.4 and their average duration_ms.",
+    "topics": [
+      "filter",
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q236",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show artist_id and qualifying song count for songs with danceability above 0.4, including only artists with at least two qualifying songs.",
+    "topics": [
+      "group_by",
+      "having",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q237",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show song names, artist names and danceability for songs with danceability above 0.4.",
+    "topics": [
+      "join",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q238",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show artist names and average danceability using songs with danceability above 0.4, including only artists with at least two qualifying songs.",
+    "topics": [
+      "join",
+      "group_by",
+      "having",
+      "filter"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q239",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Find the lowest, highest and average duration_ms across all songs.",
+    "topics": [
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q240",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show the number of songs and average duration_ms for each artist_id.",
+    "topics": [
+      "group_by",
+      "aggregate"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q241",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show artist names and average duration_ms, highest averages first.",
+    "topics": [
+      "join",
+      "group_by",
+      "aggregate"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q242",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show artist names and average duration_ms for artists with more than two songs.",
+    "topics": [
+      "join",
+      "group_by",
+      "having"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q243",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Find the number of songs containing you in their names and their average energy.",
+    "topics": [
+      "pattern_filter",
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q244",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show song and artist names for songs containing you in their names.",
+    "topics": [
+      "join",
+      "pattern_filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q245",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show song names and danceability for songs with danceability above 0.6, highest values first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q246",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Find the number of songs with danceability above 0.6 and their average duration_ms.",
+    "topics": [
+      "filter",
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q247",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show artist_id and qualifying song count for songs with danceability above 0.6, including only artists with at least two qualifying songs.",
+    "topics": [
+      "group_by",
+      "having",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q248",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show song names, artist names and danceability for songs with danceability above 0.6.",
+    "topics": [
+      "join",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q249",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show artist names and average danceability using songs with danceability above 0.6, including only artists with at least two qualifying songs.",
+    "topics": [
+      "join",
+      "group_by",
+      "having",
+      "filter"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q250",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show song names and danceability for songs with danceability above 0.8, highest values first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q251",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Find the number of songs with danceability above 0.8 and their average duration_ms.",
+    "topics": [
+      "filter",
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q252",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show artist_id and qualifying song count for songs with danceability above 0.8, including only artists with at least two qualifying songs.",
+    "topics": [
+      "group_by",
+      "having",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q253",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show song names, artist names and danceability for songs with danceability above 0.8.",
+    "topics": [
+      "join",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q254",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show artist names and average danceability using songs with danceability above 0.8, including only artists with at least two qualifying songs.",
+    "topics": [
+      "join",
+      "group_by",
+      "having",
+      "filter"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q255",
+    "fileId": "songs",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show song names and tempo for songs with tempo above 90, highest values first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q256",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show movie titles released in 2000, in alphabetical order.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q257",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Find the average rating and number of rated movies released in 2000.",
+    "topics": [
+      "join",
+      "aggregate"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q258",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show titles and ratings of movies released in 2000 with ratings of at least 8, highest-rated first.",
+    "topics": [
+      "join",
+      "filter",
+      "sort"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q259",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show directors’ names and the number of their movies released in 2000, including only directors with at least two movies that year.",
+    "topics": [
+      "join",
+      "group_by",
+      "having"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q260",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show each actor who appeared in a movie released in 2000, with each person listed once.",
+    "topics": [
+      "join",
+      "distinct",
+      "filter"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q261",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Count rated movies released in 2000 that received at least 10000 votes.",
+    "topics": [
+      "join",
+      "filter",
+      "aggregate"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q262",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show release years with more than 1000 movies, largest counts first.",
+    "topics": [
+      "group_by",
+      "having"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q263",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show average movie ratings by release year from 1990 through 1999.",
+    "topics": [
+      "join",
+      "group_by"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q264",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show names of actors appearing in Toy Story (1995), each person once.",
+    "topics": [
+      "relationship_chain",
+      "join"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q265",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show titles and years of movies containing Star Wars in their title, oldest first.",
+    "topics": [
+      "pattern_filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q266",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show movie titles released in 2005, in alphabetical order.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q267",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Find the average rating and number of rated movies released in 2005.",
+    "topics": [
+      "join",
+      "aggregate"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q268",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show titles and ratings of movies released in 2005 with ratings of at least 8, highest-rated first.",
+    "topics": [
+      "join",
+      "filter",
+      "sort"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q269",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show directors’ names and the number of their movies released in 2005, including only directors with at least two movies that year.",
+    "topics": [
+      "join",
+      "group_by",
+      "having"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q270",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show each actor who appeared in a movie released in 2005, with each person listed once.",
+    "topics": [
+      "join",
+      "distinct",
+      "filter"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q271",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Count rated movies released in 2005 that received at least 10000 votes.",
+    "topics": [
+      "join",
+      "filter",
+      "aggregate"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q272",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show release years with more than 5000 movies, largest counts first.",
+    "topics": [
+      "group_by",
+      "having"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q273",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show average movie ratings by release year from 2000 through 2009.",
+    "topics": [
+      "join",
+      "group_by"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q274",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show names of actors appearing in Toy Story 2 (1999), each person once.",
+    "topics": [
+      "relationship_chain",
+      "join"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q275",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show titles and years of movies containing Toy Story in their title, oldest first.",
+    "topics": [
+      "pattern_filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q276",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show movie titles released in 2010, in alphabetical order.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q277",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Find the average rating and number of rated movies released in 2010.",
+    "topics": [
+      "join",
+      "aggregate"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q278",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show titles and ratings of movies released in 2010 with ratings of at least 8, highest-rated first.",
+    "topics": [
+      "join",
+      "filter",
+      "sort"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q279",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show directors’ names and the number of their movies released in 2010, including only directors with at least two movies that year.",
+    "topics": [
+      "join",
+      "group_by",
+      "having"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q280",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show each actor who appeared in a movie released in 2010, with each person listed once.",
+    "topics": [
+      "join",
+      "distinct",
+      "filter"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q281",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Count rated movies released in 2010 that received at least 10000 votes.",
+    "topics": [
+      "join",
+      "filter",
+      "aggregate"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q282",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show release years with more than 10000 movies, largest counts first.",
+    "topics": [
+      "group_by",
+      "having"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q283",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show average movie ratings by release year from 2010 through 2015.",
+    "topics": [
+      "join",
+      "group_by"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q284",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show names of actors appearing in Harry Potter and the Sorcerer's Stone (2001), each person once.",
+    "topics": [
+      "relationship_chain",
+      "join"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q285",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show titles and years of movies containing Harry Potter in their title, oldest first.",
+    "topics": [
+      "pattern_filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q286",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show movie titles released in 2011, in alphabetical order.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q287",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Find the average rating and number of rated movies released in 2011.",
+    "topics": [
+      "join",
+      "aggregate"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q288",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show titles and ratings of movies released in 2011 with ratings of at least 8, highest-rated first.",
+    "topics": [
+      "join",
+      "filter",
+      "sort"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q289",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show directors’ names and the number of their movies released in 2011, including only directors with at least two movies that year.",
+    "topics": [
+      "join",
+      "group_by",
+      "having"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q290",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show each actor who appeared in a movie released in 2011, with each person listed once.",
+    "topics": [
+      "join",
+      "distinct",
+      "filter"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q291",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Count rated movies released in 2011 that received at least 10000 votes.",
+    "topics": [
+      "join",
+      "filter",
+      "aggregate"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q292",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show average movie ratings by release year from 2015 through 2019.",
+    "topics": [
+      "join",
+      "group_by"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q293",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show movie titles released in 2013, in alphabetical order.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q294",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Find the average rating and number of rated movies released in 2013.",
+    "topics": [
+      "join",
+      "aggregate"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q295",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show titles and ratings of movies released in 2013 with ratings of at least 8, highest-rated first.",
+    "topics": [
+      "join",
+      "filter",
+      "sort"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q296",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show directors’ names and the number of their movies released in 2013, including only directors with at least two movies that year.",
+    "topics": [
+      "join",
+      "group_by",
+      "having"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q297",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show each actor who appeared in a movie released in 2013, with each person listed once.",
+    "topics": [
+      "join",
+      "distinct",
+      "filter"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q298",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Count rated movies released in 2013 that received at least 10000 votes.",
+    "topics": [
+      "join",
+      "filter",
+      "aggregate"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q299",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show movie titles released in 2015, in alphabetical order.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q300",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Find the average rating and number of rated movies released in 2015.",
+    "topics": [
+      "join",
+      "aggregate"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q301",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show titles and ratings of movies released in 2015 with ratings of at least 8, highest-rated first.",
+    "topics": [
+      "join",
+      "filter",
+      "sort"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q302",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show directors’ names and the number of their movies released in 2015, including only directors with at least two movies that year.",
+    "topics": [
+      "join",
+      "group_by",
+      "having"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q303",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show each actor who appeared in a movie released in 2015, with each person listed once.",
+    "topics": [
+      "join",
+      "distinct",
+      "filter"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q304",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Count rated movies released in 2015 that received at least 10000 votes.",
+    "topics": [
+      "join",
+      "filter",
+      "aggregate"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q305",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show movie titles released in 2017, in alphabetical order.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q306",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Find the average rating and number of rated movies released in 2017.",
+    "topics": [
+      "join",
+      "aggregate"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q307",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show titles and ratings of movies released in 2017 with ratings of at least 8, highest-rated first.",
+    "topics": [
+      "join",
+      "filter",
+      "sort"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q308",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show directors’ names and the number of their movies released in 2017, including only directors with at least two movies that year.",
+    "topics": [
+      "join",
+      "group_by",
+      "having"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q309",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show each actor who appeared in a movie released in 2017, with each person listed once.",
+    "topics": [
+      "join",
+      "distinct",
+      "filter"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q310",
+    "fileId": "movies",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Count rated movies released in 2017 that received at least 10000 votes.",
+    "topics": [
+      "join",
+      "filter",
+      "aggregate"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q311",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show invoice IDs and totals billed to Brazil, largest totals first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q312",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Find the number and total value of invoices billed to Brazil.",
+    "topics": [
+      "filter",
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q313",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show customer names, invoice IDs and totals for invoices billed to Brazil.",
+    "topics": [
+      "join",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q314",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show customer names and their total invoice value for invoices billed to Brazil, including only customers with totals above 30.",
+    "topics": [
+      "join",
+      "group_by",
+      "having"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q315",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show total units purchased by genre on invoices billed to Brazil. Units are recorded as Quantity.",
+    "topics": [
+      "join",
+      "group_by",
+      "aggregate"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q316",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show billing countries with at least 10 invoices, together with invoice counts and total value.",
+    "topics": [
+      "group_by",
+      "having"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q317",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show invoice count, total value and average value by BillingCountry.",
+    "topics": [
+      "group_by",
+      "aggregate"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q318",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show invoice IDs and totals billed to Germany, largest totals first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q319",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Find the number and total value of invoices billed to Germany.",
+    "topics": [
+      "filter",
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q320",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show customer names, invoice IDs and totals for invoices billed to Germany.",
+    "topics": [
+      "join",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q321",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show customer names and their total invoice value for invoices billed to Germany, including only customers with totals above 30.",
+    "topics": [
+      "join",
+      "group_by",
+      "having"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q322",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show total units purchased by genre on invoices billed to Germany. Units are recorded as Quantity.",
+    "topics": [
+      "join",
+      "group_by",
+      "aggregate"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q323",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show billing countries with at least 15 invoices, together with invoice counts and total value.",
+    "topics": [
+      "group_by",
+      "having"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q324",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show invoice count, total value and average value by CustomerId.",
+    "topics": [
+      "group_by",
+      "aggregate"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q325",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show invoice IDs and totals billed to France, largest totals first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q326",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Find the number and total value of invoices billed to France.",
+    "topics": [
+      "filter",
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q327",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show customer names, invoice IDs and totals for invoices billed to France.",
+    "topics": [
+      "join",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q328",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show customer names and their total invoice value for invoices billed to France, including only customers with totals above 30.",
+    "topics": [
+      "join",
+      "group_by",
+      "having"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q329",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show total units purchased by genre on invoices billed to France. Units are recorded as Quantity.",
+    "topics": [
+      "join",
+      "group_by",
+      "aggregate"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q330",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show billing countries with at least 20 invoices, together with invoice counts and total value.",
+    "topics": [
+      "group_by",
+      "having"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q331",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show invoice IDs and totals billed to USA, largest totals first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q332",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Find the number and total value of invoices billed to USA.",
+    "topics": [
+      "filter",
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q333",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show customer names, invoice IDs and totals for invoices billed to USA.",
+    "topics": [
+      "join",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q334",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show customer names and their total invoice value for invoices billed to USA, including only customers with totals above 30.",
+    "topics": [
+      "join",
+      "group_by",
+      "having"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q335",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show total units purchased by genre on invoices billed to USA. Units are recorded as Quantity.",
+    "topics": [
+      "join",
+      "group_by",
+      "aggregate"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q336",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show billing countries with total invoice value above 30, largest total first.",
+    "topics": [
+      "group_by",
+      "having"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q337",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show invoice IDs and totals billed to Canada, largest totals first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q338",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Find the number and total value of invoices billed to Canada.",
+    "topics": [
+      "filter",
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q339",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show customer names, invoice IDs and totals for invoices billed to Canada.",
+    "topics": [
+      "join",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q340",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show customer names and their total invoice value for invoices billed to Canada, including only customers with totals above 30.",
+    "topics": [
+      "join",
+      "group_by",
+      "having"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q341",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show total units purchased by genre on invoices billed to Canada. Units are recorded as Quantity.",
+    "topics": [
+      "join",
+      "group_by",
+      "aggregate"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q342",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show billing countries with total invoice value above 50, largest total first.",
+    "topics": [
+      "group_by",
+      "having"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q343",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show invoice IDs and totals billed to United Kingdom, largest totals first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q344",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Find the number and total value of invoices billed to United Kingdom.",
+    "topics": [
+      "filter",
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q345",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show customer names, invoice IDs and totals for invoices billed to United Kingdom.",
+    "topics": [
+      "join",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q346",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show customer names and their total invoice value for invoices billed to United Kingdom, including only customers with totals above 30.",
+    "topics": [
+      "join",
+      "group_by",
+      "having"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q347",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show total units purchased by genre on invoices billed to United Kingdom. Units are recorded as Quantity.",
+    "topics": [
+      "join",
+      "group_by",
+      "aggregate"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q348",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show billing countries with total invoice value above 100, largest total first.",
+    "topics": [
+      "group_by",
+      "having"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q349",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show invoice IDs and totals above 10, highest first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q350",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Find the number of tracks priced above 0.99 and their average price.",
+    "topics": [
+      "filter",
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q351",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show customer names and invoice totals for invoices above 10.",
+    "topics": [
+      "join",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q352",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show track names and units purchased for tracks purchased more than once.",
+    "topics": [
+      "join",
+      "group_by",
+      "having"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q353",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show invoice IDs and totals above 15, highest first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q354",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Find the number of tracks priced above 1 and their average price.",
+    "topics": [
+      "filter",
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q355",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show customer names and invoice totals for invoices above 15.",
+    "topics": [
+      "join",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q356",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show album titles and total units purchased, largest totals first.",
+    "topics": [
+      "join",
+      "group_by",
+      "aggregate"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q357",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show invoice IDs and totals above 20, highest first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q358",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show the number of tracks at each UnitPrice.",
+    "topics": [
+      "group_by",
+      "aggregate"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q359",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show customer names and invoice totals for invoices above 20.",
+    "topics": [
+      "join",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q360",
+    "fileId": "chinook",
+    "subject": "SQL",
+    "course": "SQL Part 1",
+    "prompt": "Show genre names and total units purchased for genres with more than 100 units purchased.",
+    "topics": [
+      "join",
+      "group_by",
+      "having"
+    ],
+    "seconds": 120,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q361",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Find the number and total Amount of positive purchases in Year 2011.",
+    "topics": [
+      "filter",
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q362",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Show total positive purchases by Month in Year 2011, in month order.",
+    "topics": [
+      "group_by",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q363",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Show cardholders with positive purchases totalling more than 10000 in Year 2011, largest total first.",
+    "topics": [
+      "group_by",
+      "having",
+      "filter"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q364",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Find the number of refunds and their total positive refund value in Year 2011.",
+    "topics": [
+      "refund",
+      "aggregate"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q365",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Show positive purchase totals by cardholder and Month in Year 2011.",
+    "topics": [
+      "group_by",
+      "two_dimensions"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q366",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Show cardholder names, vendors and purchase amounts above 1000, largest amounts first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q367",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Show vendors whose positive purchases total more than 1000, with purchase count and total.",
+    "topics": [
+      "group_by",
+      "having"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q368",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Show cardholders whose refunds have a total positive value above 1000, with refund count and value.",
+    "topics": [
+      "refund",
+      "group_by",
+      "having"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q369",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Find the number and total Amount of positive purchases from vendors containing AMAZON.",
+    "topics": [
+      "pattern_filter",
+      "aggregate"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q370",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Show positive purchase totals by cardholder for vendors containing AMAZON.",
+    "topics": [
+      "pattern_filter",
+      "group_by"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q371",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Show vendor names and positive purchase amounts for vendors containing AMAZON, highest amounts first.",
+    "topics": [
+      "pattern_filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q372",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Find the number and total Amount of positive purchases in Year 2012.",
+    "topics": [
+      "filter",
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q373",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Show total positive purchases by Month in Year 2012, in month order.",
+    "topics": [
+      "group_by",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q374",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Show cardholders with positive purchases totalling more than 10000 in Year 2012, largest total first.",
+    "topics": [
+      "group_by",
+      "having",
+      "filter"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q375",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Find the number of refunds and their total positive refund value in Year 2012.",
+    "topics": [
+      "refund",
+      "aggregate"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q376",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Show positive purchase totals by cardholder and Month in Year 2012.",
+    "topics": [
+      "group_by",
+      "two_dimensions"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q377",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Show cardholder names, vendors and purchase amounts above 3000, largest amounts first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q378",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Show vendors whose positive purchases total more than 3000, with purchase count and total.",
+    "topics": [
+      "group_by",
+      "having"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q379",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Show cardholders whose refunds have a total positive value above 3000, with refund count and value.",
+    "topics": [
+      "refund",
+      "group_by",
+      "having"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q380",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Find the number and total Amount of positive purchases from vendors containing WAL-MART.",
+    "topics": [
+      "pattern_filter",
+      "aggregate"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q381",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Show positive purchase totals by cardholder for vendors containing WAL-MART.",
+    "topics": [
+      "pattern_filter",
+      "group_by"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q382",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Show vendor names and positive purchase amounts for vendors containing WAL-MART, highest amounts first.",
+    "topics": [
+      "pattern_filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q383",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Find the number and total Amount of positive purchases in Year 2013.",
+    "topics": [
+      "filter",
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q384",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Show total positive purchases by Month in Year 2013, in month order.",
+    "topics": [
+      "group_by",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q385",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Show cardholders with positive purchases totalling more than 10000 in Year 2013, largest total first.",
+    "topics": [
+      "group_by",
+      "having",
+      "filter"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q386",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Find the number of refunds and their total positive refund value in Year 2013.",
+    "topics": [
+      "refund",
+      "aggregate"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q387",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Show positive purchase totals by cardholder and Month in Year 2013.",
+    "topics": [
+      "group_by",
+      "two_dimensions"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q388",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Show cardholder names, vendors and purchase amounts above 5000, largest amounts first.",
+    "topics": [
+      "filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q389",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Show vendors whose positive purchases total more than 5000, with purchase count and total.",
+    "topics": [
+      "group_by",
+      "having"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q390",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Show cardholders whose refunds have a total positive value above 5000, with refund count and value.",
+    "topics": [
+      "refund",
+      "group_by",
+      "having"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q391",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Find the number and total Amount of positive purchases from vendors containing HOTEL.",
+    "topics": [
+      "pattern_filter",
+      "aggregate"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q392",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Show positive purchase totals by cardholder for vendors containing HOTEL.",
+    "topics": [
+      "pattern_filter",
+      "group_by"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q393",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Show vendor names and positive purchase amounts for vendors containing HOTEL, highest amounts first.",
+    "topics": [
+      "pattern_filter",
+      "sort"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q394",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Find the number and total Amount of positive purchases in Year 2014.",
+    "topics": [
+      "filter",
+      "aggregate"
+    ],
+    "seconds": 60,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q395",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Show total positive purchases by Month in Year 2014, in month order.",
+    "topics": [
+      "group_by",
+      "filter"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q396",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Show cardholders with positive purchases totalling more than 10000 in Year 2014, largest total first.",
+    "topics": [
+      "group_by",
+      "having",
+      "filter"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q397",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Find the number of refunds and their total positive refund value in Year 2014.",
+    "topics": [
+      "refund",
+      "aggregate"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q398",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Show positive purchase totals by cardholder and Month in Year 2014.",
+    "topics": [
+      "group_by",
+      "two_dimensions"
+    ],
+    "seconds": 105,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q399",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Find the number and total Amount of positive purchases from vendors containing OFFICE.",
+    "topics": [
+      "pattern_filter",
+      "aggregate"
+    ],
+    "seconds": 75,
+    "prerequisiteIds": []
+  },
+  {
+    "id": "Q400",
+    "fileId": "pcards",
+    "subject": "SQL",
+    "course": "SQL Part 2",
+    "prompt": "Show positive purchase totals by cardholder for vendors containing OFFICE.",
+    "topics": [
+      "pattern_filter",
+      "group_by"
+    ],
+    "seconds": 90,
+    "prerequisiteIds": []
+  }
+]

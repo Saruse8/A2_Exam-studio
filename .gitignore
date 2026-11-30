@@ -1,0 +1,49 @@
+# Secrets and students' data – never publish
+.streamlit/secrets.toml
+**/secrets.toml
+**/user_data/
+adaptive-practice-planner/*progress.json
+adaptive-practice-planner/attempt_log.json
+adaptive-practice-planner/study_settings.json
+adaptive-practice-planner/*question_times.json
+
+# Captured copy of the teacher's site
+*.har
+**/regression_source.js
+
+# Course materials: only the files the app uses
+/data/**
+!/data/**/
+!/data/1. Excel Part 1/PWC Excel Assignment/NYC_Film_Permits.txt
+!/data/1. Excel part 2/ETL Assignment/data/case 3/Analytics_mindset_case_studies_ETL_Case3_Excel.xlsx
+!/data/1. Excel part 2/ETL Assignment/data/case 4/Analytics_mindset_case_studies_ETL_Case4_Excel.xlsx
+!/data/1. Excel part 3/IntegrateCo Assignment/Analytics_mindset_case_studies_IntegrateCo_2015payroll.csv
+!/data/1. Excel part 3/IntegrateCo Assignment/Analytics_mindset_case_studies_IntegrateCo_2016payroll.csv
+!/data/2. SQL part 1/Assignments/cs50 assignment/songs/songs.db
+!/data/2. SQL part 1/Assignments/cs50 assignment/movies/movies.db
+!/data/2. SQL part 1/Assignments/pwc assignment/Chinook_Sqlite.sqlite
+!/data/2. SQL part 2/Pcards Assignment/pcards.db
+
+# Notes, not part of the app
+/DENIK_ZMEN.md
+/ASSIGNMENT.md
+/IMPROVEMENTS.md
+
+# Not used any more
+adaptive-practice-planner/dm_exam_flow.py
+adaptive-practice-planner/exam_generator.py
+
+# Earlier copies of the ETL files, not used any more
+adaptive-practice-planner/datasets/
+
+# Backups and caches
+*backup*
+*.bak
+zaloha_*.zip
+__pycache__/
+.DS_Store
+zaloha_*.xlsx
+.claude/
+
+# Second copy of the course materials (identical to data/, only for checking)
+/materials/

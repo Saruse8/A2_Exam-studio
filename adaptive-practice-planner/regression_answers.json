@@ -1,0 +1,925 @@
+{
+  "REG001-P": {
+    "paragraphs": [
+      "Substitute Floor area = 80 and City-centre location = 1 into this question’s model:",
+      "Predicted apartment price = 65 + (3.2 × 80) + (85 × 1) = 406.00."
+    ],
+    "modelType": "prediction"
+  },
+  "REG001-S": {
+    "paragraphs": [
+      "In this single-predictor model, a one-unit increase in floor area is associated with predicted apartment price being 3.5 units higher, on average."
+    ],
+    "modelType": "continuous"
+  },
+  "REG001-Q": {
+    "paragraphs": [
+      "The squared term’s p-value is 0.008, which is below 0.05. At the 5% significance level, the squared term is statistically significant. This is evidence that the relationship between floor area and apartment price is nonlinear."
+    ],
+    "modelType": "quadratic"
+  },
+  "REG001-I": {
+    "paragraphs": [
+      "Intercept (70): predicted apartment price for apartment outside the city centre (City-centre location = 0) when floor area = 0.",
+      "Floor area coefficient (2.9): when city-centre location = 0 (apartment outside the city centre), a one-unit increase in floor area changes predicted apartment price by 2.9 outcome units.",
+      "City-centre location coefficient (45): at floor area = 0, predicted apartment price for city-centre apartment is 45 units higher than for apartment outside the city centre. With an interaction, this group difference is not constant across values of floor area.",
+      "Interaction coefficient (0.6): the floor area slope for city-centre apartment is 0.6 units higher per predictor unit than the reference-group slope. The comparison-group slope is 2.9 + (0.6) = 3.5.",
+      "Group-specific equations: City-centre location = 0: predicted apartment price = 70 + (2.9 × Floor area). City-centre location = 1: predicted apartment price = 115 + (3.5 × Floor area). The comparison-minus-reference gap at Floor area = X is 45 + (0.6 × X).",
+      "Zero lies outside the stated range for floor area, so the intercept and group difference at zero have limited practical interpretation."
+    ],
+    "modelType": "interaction"
+  },
+  "REG002-P": {
+    "paragraphs": [
+      "Substitute Advertising spend = 120 and Weekend = 0 into this question’s model:",
+      "Predicted daily sales = 900 + (5 × 120) + (650 × 0) = 1500.00."
+    ],
+    "modelType": "prediction"
+  },
+  "REG002-S": {
+    "paragraphs": [
+      "The reference group is weekday (Weekend = 0). The comparison group is weekend day (Weekend = 1).",
+      "The model predicts daily sales to be 600 units higher for weekend day than for weekday, on average.",
+      "Predicted daily sales is 1500 for the reference group and 2100 for the comparison group, in the stated units (daily sales (EUR))."
+    ],
+    "modelType": "dummy"
+  },
+  "REG002-Q": {
+    "paragraphs": [
+      "The squared term’s p-value is 0.004, which is below 0.05. At the 5% significance level, the squared term is statistically significant. This is evidence that the relationship between advertising spend and daily sales is nonlinear."
+    ],
+    "modelType": "quadratic"
+  },
+  "REG002-I": {
+    "paragraphs": [
+      "Intercept (950): predicted daily sales for weekday (Weekend = 0) when advertising spend = 0.",
+      "Advertising spend coefficient (4.5): when weekend = 0 (weekday), a one-unit increase in advertising spend changes predicted daily sales by 4.5 outcome units.",
+      "Weekend coefficient (500): at advertising spend = 0, predicted daily sales for weekend day is 500 units higher than for weekday. With an interaction, this group difference is not constant across values of advertising spend.",
+      "Interaction coefficient (1.5): the advertising spend slope for weekend day is 1.5 units higher per predictor unit than the reference-group slope. The comparison-group slope is 4.5 + (1.5) = 6.",
+      "Group-specific equations: Weekend = 0: predicted daily sales = 950 + (4.5 × Advertising spend). Weekend = 1: predicted daily sales = 1450 + (6 × Advertising spend). The comparison-minus-reference gap at Advertising spend = X is 500 + (1.5 × X)."
+    ],
+    "modelType": "interaction"
+  },
+  "REG003-P": {
+    "paragraphs": [
+      "Substitute Experience = 10 and Professional certification = 1 into this question’s model:",
+      "Predicted hourly wage = 15 + (0.8 × 10) + (4 × 1) = 27.00."
+    ],
+    "modelType": "prediction"
+  },
+  "REG003-S": {
+    "paragraphs": [
+      "In this single-predictor model, a one-unit increase in experience is associated with predicted hourly wage being 0.75 units higher, on average."
+    ],
+    "modelType": "continuous"
+  },
+  "REG003-Q": {
+    "paragraphs": [
+      "The squared term’s p-value is 0.115, which is above or equal to 0.05. At the 5% significance level, the squared term is not statistically significant. This test does not provide sufficient evidence that the relationship between experience and hourly wage is nonlinear. A linear model is the simpler choice based on this test; it does not prove that the relationship is exactly linear."
+    ],
+    "modelType": "quadratic"
+  },
+  "REG003-I": {
+    "paragraphs": [
+      "Intercept (15): predicted hourly wage for employee without professional certification (Professional certification = 0) when experience = 0.",
+      "Experience coefficient (0.7): when professional certification = 0 (employee without professional certification), a one-unit increase in experience changes predicted hourly wage by 0.7 outcome units.",
+      "Professional certification coefficient (3): at experience = 0, predicted hourly wage for employee with professional certification is 3 units higher than for employee without professional certification. With an interaction, this group difference is not constant across values of experience.",
+      "Interaction coefficient (0.2): the experience slope for employee with professional certification is 0.2 units higher per predictor unit than the reference-group slope. The comparison-group slope is 0.7 + (0.2) = 0.9.",
+      "Group-specific equations: Professional certification = 0: predicted hourly wage = 15 + (0.7 × Experience). Professional certification = 1: predicted hourly wage = 18 + (0.9 × Experience). The comparison-minus-reference gap at Experience = X is 3 + (0.2 × X)."
+    ],
+    "modelType": "interaction"
+  },
+  "REG004-P": {
+    "paragraphs": [
+      "Substitute Car age = 5 and Electric car = 0 into this question’s model:",
+      "Predicted car price = 30 + (-1.6 × 5) + (6 × 0) = 22.00."
+    ],
+    "modelType": "prediction"
+  },
+  "REG004-S": {
+    "paragraphs": [
+      "The reference group is petrol car (Electric car = 0). The comparison group is electric car (Electric car = 1).",
+      "The model predicts car price to be 5 units higher for electric car than for petrol car, on average.",
+      "Predicted car price is 19 for the reference group and 24 for the comparison group, in the stated units (car price (thousand EUR))."
+    ],
+    "modelType": "dummy"
+  },
+  "REG004-Q": {
+    "paragraphs": [
+      "The squared term’s p-value is 0.31, which is above or equal to 0.05. At the 5% significance level, the squared term is not statistically significant. This test does not provide sufficient evidence that the relationship between car age and car price is nonlinear. A linear model is the simpler choice based on this test; it does not prove that the relationship is exactly linear."
+    ],
+    "modelType": "quadratic"
+  },
+  "REG004-I": {
+    "paragraphs": [
+      "Intercept (31): predicted car price for petrol car (Electric car = 0) when car age = 0.",
+      "Car age coefficient (-1.7): when electric car = 0 (petrol car), a one-unit increase in car age changes predicted car price by -1.7 outcome units.",
+      "Electric car coefficient (7): at car age = 0, predicted car price for electric car is 7 units higher than for petrol car. With an interaction, this group difference is not constant across values of car age.",
+      "Interaction coefficient (-0.25): the car age slope for electric car is 0.25 units lower per predictor unit than the reference-group slope. The comparison-group slope is -1.7 + (-0.25) = -1.95.",
+      "Group-specific equations: Electric car = 0: predicted car price = 31 + (-1.7 × Car age). Electric car = 1: predicted car price = 38 + (-1.95 × Car age). The comparison-minus-reference gap at Car age = X is 7 + (-0.25 × X)."
+    ],
+    "modelType": "interaction"
+  },
+  "REG005-P": {
+    "paragraphs": [
+      "Substitute Occupied rooms = 60 and Sea view = 1 into this question’s model:",
+      "Predicted daily room revenue = 400 + (105 × 60) + (1500 × 1) = 8200.00."
+    ],
+    "modelType": "prediction"
+  },
+  "REG005-S": {
+    "paragraphs": [
+      "In this single-predictor model, a one-unit increase in occupied rooms is associated with predicted daily room revenue being 100 units higher, on average."
+    ],
+    "modelType": "continuous"
+  },
+  "REG005-Q": {
+    "paragraphs": [
+      "The squared term’s p-value is 0.043, which is below 0.05. At the 5% significance level, the squared term is statistically significant. This is evidence that the relationship between occupied rooms and daily room revenue is nonlinear."
+    ],
+    "modelType": "quadratic"
+  },
+  "REG005-I": {
+    "paragraphs": [
+      "Intercept (450): predicted daily room revenue for hotel without a sea view (Sea view = 0) when occupied rooms = 0.",
+      "Occupied rooms coefficient (95): when sea view = 0 (hotel without a sea view), a one-unit increase in occupied rooms changes predicted daily room revenue by 95 outcome units.",
+      "Sea view coefficient (1000): at occupied rooms = 0, predicted daily room revenue for hotel with a sea view is 1000 units higher than for hotel without a sea view. With an interaction, this group difference is not constant across values of occupied rooms.",
+      "Interaction coefficient (20): the occupied rooms slope for hotel with a sea view is 20 units higher per predictor unit than the reference-group slope. The comparison-group slope is 95 + (20) = 115.",
+      "Group-specific equations: Sea view = 0: predicted daily room revenue = 450 + (95 × Occupied rooms). Sea view = 1: predicted daily room revenue = 1450 + (115 × Occupied rooms). The comparison-minus-reference gap at Occupied rooms = X is 1000 + (20 × X).",
+      "Zero lies outside the stated range for occupied rooms, so the intercept and group difference at zero have limited practical interpretation."
+    ],
+    "modelType": "interaction"
+  },
+  "REG006-P": {
+    "paragraphs": [
+      "Substitute Delivery distance = 8 and Rush hour = 1 into this question’s model:",
+      "Predicted delivery time = 12 + (2.4 × 8) + (9 × 1) = 40.20."
+    ],
+    "modelType": "prediction"
+  },
+  "REG006-S": {
+    "paragraphs": [
+      "The reference group is delivery outside rush hour (Rush hour = 0). The comparison group is rush-hour delivery (Rush hour = 1).",
+      "The model predicts delivery time to be 8 units higher for rush-hour delivery than for delivery outside rush hour, on average.",
+      "Predicted delivery time is 30 for the reference group and 38 for the comparison group, in the stated units (delivery time (minutes))."
+    ],
+    "modelType": "dummy"
+  },
+  "REG006-Q": {
+    "paragraphs": [
+      "The squared term’s p-value is 0.036, which is below 0.05. At the 5% significance level, the squared term is statistically significant. This is evidence that the relationship between delivery distance and delivery time is nonlinear."
+    ],
+    "modelType": "quadratic"
+  },
+  "REG006-I": {
+    "paragraphs": [
+      "Intercept (11): predicted delivery time for delivery outside rush hour (Rush hour = 0) when delivery distance = 0.",
+      "Delivery distance coefficient (2.1): when rush hour = 0 (delivery outside rush hour), a one-unit increase in delivery distance changes predicted delivery time by 2.1 outcome units.",
+      "Rush hour coefficient (5): at delivery distance = 0, predicted delivery time for rush-hour delivery is 5 units higher than for delivery outside rush hour. With an interaction, this group difference is not constant across values of delivery distance.",
+      "Interaction coefficient (0.6): the delivery distance slope for rush-hour delivery is 0.6 units higher per predictor unit than the reference-group slope. The comparison-group slope is 2.1 + (0.6) = 2.7.",
+      "Group-specific equations: Rush hour = 0: predicted delivery time = 11 + (2.1 × Delivery distance). Rush hour = 1: predicted delivery time = 16 + (2.7 × Delivery distance). The comparison-minus-reference gap at Delivery distance = X is 5 + (0.6 × X).",
+      "Zero lies outside the stated range for delivery distance, so the intercept and group difference at zero have limited practical interpretation."
+    ],
+    "modelType": "interaction"
+  },
+  "REG007-P": {
+    "paragraphs": [
+      "Substitute Household size = 3 and Electric vehicle ownership = 0 into this question’s model:",
+      "Predicted monthly electricity use = 90 + (55 × 3) + (180 × 0) = 255.00."
+    ],
+    "modelType": "prediction"
+  },
+  "REG007-S": {
+    "paragraphs": [
+      "In this single-predictor model, a one-unit increase in household size is associated with predicted monthly electricity use being 50 units higher, on average."
+    ],
+    "modelType": "continuous"
+  },
+  "REG007-Q": {
+    "paragraphs": [
+      "The squared term’s p-value is 0.012, which is below 0.05. At the 5% significance level, the squared term is statistically significant. This is evidence that the relationship between household size and monthly electricity use is nonlinear."
+    ],
+    "modelType": "quadratic"
+  },
+  "REG007-I": {
+    "paragraphs": [
+      "Intercept (95): predicted monthly electricity use for household without an electric vehicle (Electric vehicle ownership = 0) when household size = 0.",
+      "Household size coefficient (48): when electric vehicle ownership = 0 (household without an electric vehicle), a one-unit increase in household size changes predicted monthly electricity use by 48 outcome units.",
+      "Electric vehicle ownership coefficient (130): at household size = 0, predicted monthly electricity use for household with an electric vehicle is 130 units higher than for household without an electric vehicle. With an interaction, this group difference is not constant across values of household size.",
+      "Interaction coefficient (18): the household size slope for household with an electric vehicle is 18 units higher per predictor unit than the reference-group slope. The comparison-group slope is 48 + (18) = 66.",
+      "Group-specific equations: Electric vehicle ownership = 0: predicted monthly electricity use = 95 + (48 × Household size). Electric vehicle ownership = 1: predicted monthly electricity use = 225 + (66 × Household size). The comparison-minus-reference gap at Household size = X is 130 + (18 × X).",
+      "Zero lies outside the stated range for household size, so the intercept and group difference at zero have limited practical interpretation."
+    ],
+    "modelType": "interaction"
+  },
+  "REG008-P": {
+    "paragraphs": [
+      "Substitute Outside temperature = 20 and University proximity = 1 into this question’s model:",
+      "Predicted daily sales = 1600 + (-18 × 20) + (350 × 1) = 1590.00."
+    ],
+    "modelType": "prediction"
+  },
+  "REG008-S": {
+    "paragraphs": [
+      "The reference group is shop away from a university (University proximity = 0). The comparison group is shop near a university (University proximity = 1).",
+      "The model predicts daily sales to be 300 units higher for shop near a university than for shop away from a university, on average.",
+      "Predicted daily sales is 1250 for the reference group and 1550 for the comparison group, in the stated units (daily sales (EUR))."
+    ],
+    "modelType": "dummy"
+  },
+  "REG008-Q": {
+    "paragraphs": [
+      "The squared term’s p-value is 0.23, which is above or equal to 0.05. At the 5% significance level, the squared term is not statistically significant. This test does not provide sufficient evidence that the relationship between outside temperature and daily sales is nonlinear. A linear model is the simpler choice based on this test; it does not prove that the relationship is exactly linear."
+    ],
+    "modelType": "quadratic"
+  },
+  "REG008-I": {
+    "paragraphs": [
+      "Intercept (1550): predicted daily sales for shop away from a university (University proximity = 0) when outside temperature = 0.",
+      "Outside temperature coefficient (-15): when university proximity = 0 (shop away from a university), a one-unit increase in outside temperature changes predicted daily sales by -15 outcome units.",
+      "University proximity coefficient (400): at outside temperature = 0, predicted daily sales for shop near a university is 400 units higher than for shop away from a university. With an interaction, this group difference is not constant across values of outside temperature.",
+      "Interaction coefficient (-4): the outside temperature slope for shop near a university is 4 units lower per predictor unit than the reference-group slope. The comparison-group slope is -15 + (-4) = -19.",
+      "Group-specific equations: University proximity = 0: predicted daily sales = 1550 + (-15 × Outside temperature). University proximity = 1: predicted daily sales = 1950 + (-19 × Outside temperature). The comparison-minus-reference gap at Outside temperature = X is 400 + (-4 × X).",
+      "Zero lies outside the stated range for outside temperature, so the intercept and group difference at zero have limited practical interpretation."
+    ],
+    "modelType": "interaction"
+  },
+  "REG009-P": {
+    "paragraphs": [
+      "Substitute Daily output = 500 and Automated line = 1 into this question’s model:",
+      "Predicted daily production cost = 1200 + (8 × 500) + (-600 × 1) = 4600.00."
+    ],
+    "modelType": "prediction"
+  },
+  "REG009-S": {
+    "paragraphs": [
+      "In this single-predictor model, a one-unit increase in daily output is associated with predicted daily production cost being 7.5 units higher, on average."
+    ],
+    "modelType": "continuous"
+  },
+  "REG009-Q": {
+    "paragraphs": [
+      "The squared term’s p-value is 0.001, which is below 0.05. At the 5% significance level, the squared term is statistically significant. This is evidence that the relationship between daily output and daily production cost is nonlinear."
+    ],
+    "modelType": "quadratic"
+  },
+  "REG009-I": {
+    "paragraphs": [
+      "Intercept (1600): predicted daily production cost for manual production line (Automated line = 0) when daily output = 0.",
+      "Daily output coefficient (9): when automated line = 0 (manual production line), a one-unit increase in daily output changes predicted daily production cost by 9 outcome units.",
+      "Automated line coefficient (-300): at daily output = 0, predicted daily production cost for automated production line is 300 units lower than for manual production line. With an interaction, this group difference is not constant across values of daily output.",
+      "Interaction coefficient (-2): the daily output slope for automated production line is 2 units lower per predictor unit than the reference-group slope. The comparison-group slope is 9 + (-2) = 7.",
+      "Group-specific equations: Automated line = 0: predicted daily production cost = 1600 + (9 × Daily output). Automated line = 1: predicted daily production cost = 1300 + (7 × Daily output). The comparison-minus-reference gap at Daily output = X is -300 + (-2 × X).",
+      "Zero lies outside the stated range for daily output, so the intercept and group difference at zero have limited practical interpretation."
+    ],
+    "modelType": "interaction"
+  },
+  "REG010-P": {
+    "paragraphs": [
+      "Substitute Delivery fee = 5 and Next-day delivery = 0 into this question’s model:",
+      "Predicted daily orders = 260 + (-12 × 5) + (35 × 0) = 200.00."
+    ],
+    "modelType": "prediction"
+  },
+  "REG010-S": {
+    "paragraphs": [
+      "The reference group is store offering standard delivery (Next-day delivery = 0). The comparison group is store offering next-day delivery (Next-day delivery = 1).",
+      "The model predicts daily orders to be 30 units higher for store offering next-day delivery than for store offering standard delivery, on average.",
+      "Predicted daily orders is 190 for the reference group and 220 for the comparison group, in the stated units (daily orders (orders per day))."
+    ],
+    "modelType": "dummy"
+  },
+  "REG010-Q": {
+    "paragraphs": [
+      "The squared term’s p-value is 0.067, which is above or equal to 0.05. At the 5% significance level, the squared term is not statistically significant. This test does not provide sufficient evidence that the relationship between delivery fee and daily orders is nonlinear. A linear model is the simpler choice based on this test; it does not prove that the relationship is exactly linear."
+    ],
+    "modelType": "quadratic"
+  },
+  "REG010-I": {
+    "paragraphs": [
+      "Intercept (250): predicted daily orders for store offering standard delivery (Next-day delivery = 0) when delivery fee = 0.",
+      "Delivery fee coefficient (-10): when next-day delivery = 0 (store offering standard delivery), a one-unit increase in delivery fee changes predicted daily orders by -10 outcome units.",
+      "Next-day delivery coefficient (45): at delivery fee = 0, predicted daily orders for store offering next-day delivery is 45 units higher than for store offering standard delivery. With an interaction, this group difference is not constant across values of delivery fee.",
+      "Interaction coefficient (-2): the delivery fee slope for store offering next-day delivery is 2 units lower per predictor unit than the reference-group slope. The comparison-group slope is -10 + (-2) = -12.",
+      "Group-specific equations: Next-day delivery = 0: predicted daily orders = 250 + (-10 × Delivery fee). Next-day delivery = 1: predicted daily orders = 295 + (-12 × Delivery fee). The comparison-minus-reference gap at Delivery fee = X is 45 + (-2 × X)."
+    ],
+    "modelType": "interaction"
+  },
+  "REG011-P": {
+    "paragraphs": [
+      "Substitute Office area = 100 and Modern building = 1 into this question’s model:",
+      "Predicted monthly rent = 500 + (22 × 100) + (600 × 1) = 3300.00."
+    ],
+    "modelType": "prediction"
+  },
+  "REG011-S": {
+    "paragraphs": [
+      "In this single-predictor model, a one-unit increase in office area is associated with predicted monthly rent being 20 units higher, on average."
+    ],
+    "modelType": "continuous"
+  },
+  "REG011-Q": {
+    "paragraphs": [
+      "The squared term’s p-value is 0.082, which is above or equal to 0.05. At the 5% significance level, the squared term is not statistically significant. This test does not provide sufficient evidence that the relationship between office area and monthly rent is nonlinear. A linear model is the simpler choice based on this test; it does not prove that the relationship is exactly linear."
+    ],
+    "modelType": "quadratic"
+  },
+  "REG011-I": {
+    "paragraphs": [
+      "Intercept (600): predicted monthly rent for office in an older building (Modern building = 0) when office area = 0.",
+      "Office area coefficient (19): when modern building = 0 (office in an older building), a one-unit increase in office area changes predicted monthly rent by 19 outcome units.",
+      "Modern building coefficient (300): at office area = 0, predicted monthly rent for office in a modern building is 300 units higher than for office in an older building. With an interaction, this group difference is not constant across values of office area.",
+      "Interaction coefficient (4): the office area slope for office in a modern building is 4 units higher per predictor unit than the reference-group slope. The comparison-group slope is 19 + (4) = 23.",
+      "Group-specific equations: Modern building = 0: predicted monthly rent = 600 + (19 × Office area). Modern building = 1: predicted monthly rent = 900 + (23 × Office area). The comparison-minus-reference gap at Office area = X is 300 + (4 × X).",
+      "Zero lies outside the stated range for office area, so the intercept and group difference at zero have limited practical interpretation."
+    ],
+    "modelType": "interaction"
+  },
+  "REG012-P": {
+    "paragraphs": [
+      "Substitute Monthly membership fee = 45 and Swimming pool = 1 into this question’s model:",
+      "Predicted daily visits = 300 + (-2 × 45) + (60 × 1) = 270.00."
+    ],
+    "modelType": "prediction"
+  },
+  "REG012-S": {
+    "paragraphs": [
+      "The reference group is gym without a swimming pool (Swimming pool = 0). The comparison group is gym with a swimming pool (Swimming pool = 1).",
+      "The model predicts daily visits to be 55 units higher for gym with a swimming pool than for gym without a swimming pool, on average.",
+      "Predicted daily visits is 185 for the reference group and 240 for the comparison group, in the stated units (daily visits (visits per day))."
+    ],
+    "modelType": "dummy"
+  },
+  "REG012-Q": {
+    "paragraphs": [
+      "The squared term’s p-value is 0.028, which is below 0.05. At the 5% significance level, the squared term is statistically significant. This is evidence that the relationship between monthly membership fee and daily visits is nonlinear."
+    ],
+    "modelType": "quadratic"
+  },
+  "REG012-I": {
+    "paragraphs": [
+      "Intercept (310): predicted daily visits for gym without a swimming pool (Swimming pool = 0) when monthly membership fee = 0.",
+      "Monthly membership fee coefficient (-2.2): when swimming pool = 0 (gym without a swimming pool), a one-unit increase in monthly membership fee changes predicted daily visits by -2.2 outcome units.",
+      "Swimming pool coefficient (80): at monthly membership fee = 0, predicted daily visits for gym with a swimming pool is 80 units higher than for gym without a swimming pool. With an interaction, this group difference is not constant across values of monthly membership fee.",
+      "Interaction coefficient (-0.4): the monthly membership fee slope for gym with a swimming pool is 0.4 units lower per predictor unit than the reference-group slope. The comparison-group slope is -2.2 + (-0.4) = -2.6.",
+      "Group-specific equations: Swimming pool = 0: predicted daily visits = 310 + (-2.2 × Monthly membership fee). Swimming pool = 1: predicted daily visits = 390 + (-2.6 × Monthly membership fee). The comparison-minus-reference gap at Monthly membership fee = X is 80 + (-0.4 × X).",
+      "Zero lies outside the stated range for monthly membership fee, so the intercept and group difference at zero have limited practical interpretation."
+    ],
+    "modelType": "interaction"
+  },
+  "REG013-P": {
+    "paragraphs": [
+      "Substitute Fertiliser application = 100 and Irrigation = 0 into this question’s model:",
+      "Predicted wheat yield = 2.5 + (0.018 × 100) + (1.2 × 0) = 4.30."
+    ],
+    "modelType": "prediction"
+  },
+  "REG013-S": {
+    "paragraphs": [
+      "In this single-predictor model, a one-unit increase in fertiliser application is associated with predicted wheat yield being 0.016 units higher, on average."
+    ],
+    "modelType": "continuous"
+  },
+  "REG013-Q": {
+    "paragraphs": [
+      "The squared term’s p-value is 0.008, which is below 0.05. At the 5% significance level, the squared term is statistically significant. This is evidence that the relationship between fertiliser application and wheat yield is nonlinear."
+    ],
+    "modelType": "quadratic"
+  },
+  "REG013-I": {
+    "paragraphs": [
+      "Intercept (2.4): predicted wheat yield for non-irrigated field (Irrigation = 0) when fertiliser application = 0.",
+      "Fertiliser application coefficient (0.015): when irrigation = 0 (non-irrigated field), a one-unit increase in fertiliser application changes predicted wheat yield by 0.015 outcome units.",
+      "Irrigation coefficient (0.8): at fertiliser application = 0, predicted wheat yield for irrigated field is 0.8 units higher than for non-irrigated field. With an interaction, this group difference is not constant across values of fertiliser application.",
+      "Interaction coefficient (0.006): the fertiliser application slope for irrigated field is 0.006 units higher per predictor unit than the reference-group slope. The comparison-group slope is 0.015 + (0.006) = 0.021.",
+      "Group-specific equations: Irrigation = 0: predicted wheat yield = 2.4 + (0.015 × Fertiliser application). Irrigation = 1: predicted wheat yield = 3.2 + (0.021 × Fertiliser application). The comparison-minus-reference gap at Fertiliser application = X is 0.8 + (0.006 × X)."
+    ],
+    "modelType": "interaction"
+  },
+  "REG014-P": {
+    "paragraphs": [
+      "Substitute Ticket price = 12 and Premium seating = 1 into this question’s model:",
+      "Predicted weekly attendance = 1800 + (-65 × 12) + (220 × 1) = 1240.00."
+    ],
+    "modelType": "prediction"
+  },
+  "REG014-S": {
+    "paragraphs": [
+      "The reference group is cinema with standard seating (Premium seating = 0). The comparison group is cinema with premium seating (Premium seating = 1).",
+      "The model predicts weekly attendance to be 180 units higher for cinema with premium seating than for cinema with standard seating, on average.",
+      "Predicted weekly attendance is 950 for the reference group and 1130 for the comparison group, in the stated units (weekly attendance (tickets per week))."
+    ],
+    "modelType": "dummy"
+  },
+  "REG014-Q": {
+    "paragraphs": [
+      "The squared term’s p-value is 0.004, which is below 0.05. At the 5% significance level, the squared term is statistically significant. This is evidence that the relationship between ticket price and weekly attendance is nonlinear."
+    ],
+    "modelType": "quadratic"
+  },
+  "REG014-I": {
+    "paragraphs": [
+      "Intercept (1850): predicted weekly attendance for cinema with standard seating (Premium seating = 0) when ticket price = 0.",
+      "Ticket price coefficient (-70): when premium seating = 0 (cinema with standard seating), a one-unit increase in ticket price changes predicted weekly attendance by -70 outcome units.",
+      "Premium seating coefficient (300): at ticket price = 0, predicted weekly attendance for cinema with premium seating is 300 units higher than for cinema with standard seating. With an interaction, this group difference is not constant across values of ticket price.",
+      "Interaction coefficient (-8): the ticket price slope for cinema with premium seating is 8 units lower per predictor unit than the reference-group slope. The comparison-group slope is -70 + (-8) = -78.",
+      "Group-specific equations: Premium seating = 0: predicted weekly attendance = 1850 + (-70 × Ticket price). Premium seating = 1: predicted weekly attendance = 2150 + (-78 × Ticket price). The comparison-minus-reference gap at Ticket price = X is 300 + (-8 × X).",
+      "Zero lies outside the stated range for ticket price, so the intercept and group difference at zero have limited practical interpretation."
+    ],
+    "modelType": "interaction"
+  },
+  "REG015-P": {
+    "paragraphs": [
+      "Substitute Driver age = 40 and Recent claim = 0 into this question’s model:",
+      "Predicted annual car insurance premium = 1100 + (-8 × 40) + (250 × 0) = 780.00."
+    ],
+    "modelType": "prediction"
+  },
+  "REG015-S": {
+    "paragraphs": [
+      "In this single-predictor model, a one-unit increase in driver age is associated with predicted annual car insurance premium being 7 units lower, on average."
+    ],
+    "modelType": "continuous"
+  },
+  "REG015-Q": {
+    "paragraphs": [
+      "The squared term’s p-value is 0.115, which is above or equal to 0.05. At the 5% significance level, the squared term is not statistically significant. This test does not provide sufficient evidence that the relationship between driver age and annual car insurance premium is nonlinear. A linear model is the simpler choice based on this test; it does not prove that the relationship is exactly linear."
+    ],
+    "modelType": "quadratic"
+  },
+  "REG015-I": {
+    "paragraphs": [
+      "Intercept (1200): predicted annual car insurance premium for driver without a recent claim (Recent claim = 0) when driver age = 0.",
+      "Driver age coefficient (-9): when recent claim = 0 (driver without a recent claim), a one-unit increase in driver age changes predicted annual car insurance premium by -9 outcome units.",
+      "Recent claim coefficient (400): at driver age = 0, predicted annual car insurance premium for driver with a recent claim is 400 units higher than for driver without a recent claim. With an interaction, this group difference is not constant across values of driver age.",
+      "Interaction coefficient (-3): the driver age slope for driver with a recent claim is 3 units lower per predictor unit than the reference-group slope. The comparison-group slope is -9 + (-3) = -12.",
+      "Group-specific equations: Recent claim = 0: predicted annual car insurance premium = 1200 + (-9 × Driver age). Recent claim = 1: predicted annual car insurance premium = 1600 + (-12 × Driver age). The comparison-minus-reference gap at Driver age = X is 400 + (-3 × X).",
+      "Zero lies outside the stated range for driver age, so the intercept and group difference at zero have limited practical interpretation."
+    ],
+    "modelType": "interaction"
+  },
+  "REG016-P": {
+    "paragraphs": [
+      "Substitute Meals prepared = 200 and Waste monitoring = 1 into this question’s model:",
+      "Predicted daily food waste = 4 + (0.06 × 200) + (-3 × 1) = 13.00."
+    ],
+    "modelType": "prediction"
+  },
+  "REG016-S": {
+    "paragraphs": [
+      "The reference group is restaurant without a waste-monitoring system (Waste monitoring = 0). The comparison group is restaurant using a waste-monitoring system (Waste monitoring = 1).",
+      "The model predicts daily food waste to be 4 units lower for restaurant using a waste-monitoring system than for restaurant without a waste-monitoring system, on average.",
+      "Predicted daily food waste is 17 for the reference group and 13 for the comparison group, in the stated units (daily food waste (kg))."
+    ],
+    "modelType": "dummy"
+  },
+  "REG016-Q": {
+    "paragraphs": [
+      "The squared term’s p-value is 0.31, which is above or equal to 0.05. At the 5% significance level, the squared term is not statistically significant. This test does not provide sufficient evidence that the relationship between meals prepared and daily food waste is nonlinear. A linear model is the simpler choice based on this test; it does not prove that the relationship is exactly linear."
+    ],
+    "modelType": "quadratic"
+  },
+  "REG016-I": {
+    "paragraphs": [
+      "Intercept (4): predicted daily food waste for restaurant without a waste-monitoring system (Waste monitoring = 0) when meals prepared = 0.",
+      "Meals prepared coefficient (0.07): when waste monitoring = 0 (restaurant without a waste-monitoring system), a one-unit increase in meals prepared changes predicted daily food waste by 0.07 outcome units.",
+      "Waste monitoring coefficient (-1.5): at meals prepared = 0, predicted daily food waste for restaurant using a waste-monitoring system is 1.5 units lower than for restaurant without a waste-monitoring system. With an interaction, this group difference is not constant across values of meals prepared.",
+      "Interaction coefficient (-0.02): the meals prepared slope for restaurant using a waste-monitoring system is 0.02 units lower per predictor unit than the reference-group slope. The comparison-group slope is 0.07 + (-0.02) = 0.05.",
+      "Group-specific equations: Waste monitoring = 0: predicted daily food waste = 4 + (0.07 × Meals prepared). Waste monitoring = 1: predicted daily food waste = 2.5 + (0.05 × Meals prepared). The comparison-minus-reference gap at Meals prepared = X is -1.5 + (-0.02 × X).",
+      "Zero lies outside the stated range for meals prepared, so the intercept and group difference at zero have limited practical interpretation."
+    ],
+    "modelType": "interaction"
+  },
+  "REG017-P": {
+    "paragraphs": [
+      "Substitute Daily orders = 250 and Barcode scanners = 0 into this question’s model:",
+      "Predicted daily processing time = 8 + (0.12 × 250) + (-5 × 0) = 38.00."
+    ],
+    "modelType": "prediction"
+  },
+  "REG017-S": {
+    "paragraphs": [
+      "In this single-predictor model, a one-unit increase in daily orders is associated with predicted daily processing time being 0.11 units higher, on average."
+    ],
+    "modelType": "continuous"
+  },
+  "REG017-Q": {
+    "paragraphs": [
+      "The squared term’s p-value is 0.043, which is below 0.05. At the 5% significance level, the squared term is statistically significant. This is evidence that the relationship between daily orders and daily processing time is nonlinear."
+    ],
+    "modelType": "quadratic"
+  },
+  "REG017-I": {
+    "paragraphs": [
+      "Intercept (10): predicted daily processing time for warehouse without barcode scanners (Barcode scanners = 0) when daily orders = 0.",
+      "Daily orders coefficient (0.14): when barcode scanners = 0 (warehouse without barcode scanners), a one-unit increase in daily orders changes predicted daily processing time by 0.14 outcome units.",
+      "Barcode scanners coefficient (-3): at daily orders = 0, predicted daily processing time for warehouse using barcode scanners is 3 units lower than for warehouse without barcode scanners. With an interaction, this group difference is not constant across values of daily orders.",
+      "Interaction coefficient (-0.04): the daily orders slope for warehouse using barcode scanners is 0.04 units lower per predictor unit than the reference-group slope. The comparison-group slope is 0.14 + (-0.04) = 0.1.",
+      "Group-specific equations: Barcode scanners = 0: predicted daily processing time = 10 + (0.14 × Daily orders). Barcode scanners = 1: predicted daily processing time = 7 + (0.1 × Daily orders). The comparison-minus-reference gap at Daily orders = X is -3 + (-0.04 × X).",
+      "Zero lies outside the stated range for daily orders, so the intercept and group difference at zero have limited practical interpretation."
+    ],
+    "modelType": "interaction"
+  },
+  "REG018-P": {
+    "paragraphs": [
+      "Substitute Nightly price = 120 and Private pool = 1 into this question’s model:",
+      "Predicted booked nights = 28 + (-0.08 × 120) + (5 × 1) = 23.40."
+    ],
+    "modelType": "prediction"
+  },
+  "REG018-S": {
+    "paragraphs": [
+      "The reference group is home without a private pool (Private pool = 0). The comparison group is home with a private pool (Private pool = 1).",
+      "The model predicts booked nights to be 4 units higher for home with a private pool than for home without a private pool, on average.",
+      "Predicted booked nights is 17 for the reference group and 21 for the comparison group, in the stated units (booked nights (nights per month))."
+    ],
+    "modelType": "dummy"
+  },
+  "REG018-Q": {
+    "paragraphs": [
+      "The squared term’s p-value is 0.036, which is below 0.05. At the 5% significance level, the squared term is statistically significant. This is evidence that the relationship between nightly price and booked nights is nonlinear."
+    ],
+    "modelType": "quadratic"
+  },
+  "REG018-I": {
+    "paragraphs": [
+      "Intercept (29): predicted booked nights for home without a private pool (Private pool = 0) when nightly price = 0.",
+      "Nightly price coefficient (-0.09): when private pool = 0 (home without a private pool), a one-unit increase in nightly price changes predicted booked nights by -0.09 outcome units.",
+      "Private pool coefficient (7): at nightly price = 0, predicted booked nights for home with a private pool is 7 units higher than for home without a private pool. With an interaction, this group difference is not constant across values of nightly price.",
+      "Interaction coefficient (-0.015): the nightly price slope for home with a private pool is 0.015 units lower per predictor unit than the reference-group slope. The comparison-group slope is -0.09 + (-0.015) = -0.105.",
+      "Group-specific equations: Private pool = 0: predicted booked nights = 29 + (-0.09 × Nightly price). Private pool = 1: predicted booked nights = 36 + (-0.105 × Nightly price). The comparison-minus-reference gap at Nightly price = X is 7 + (-0.015 × X).",
+      "Zero lies outside the stated range for nightly price, so the intercept and group difference at zero have limited practical interpretation."
+    ],
+    "modelType": "interaction"
+  },
+  "REG019-P": {
+    "paragraphs": [
+      "Substitute Sunshine = 7 and Cycling-route proximity = 0 into this question’s model:",
+      "Predicted daily sales = 450 + (85 × 7) + (250 × 0) = 1045.00."
+    ],
+    "modelType": "prediction"
+  },
+  "REG019-S": {
+    "paragraphs": [
+      "In this single-predictor model, a one-unit increase in sunshine is associated with predicted daily sales being 80 units higher, on average."
+    ],
+    "modelType": "continuous"
+  },
+  "REG019-Q": {
+    "paragraphs": [
+      "The squared term’s p-value is 0.012, which is below 0.05. At the 5% significance level, the squared term is statistically significant. This is evidence that the relationship between sunshine and daily sales is nonlinear."
+    ],
+    "modelType": "quadratic"
+  },
+  "REG019-I": {
+    "paragraphs": [
+      "Intercept (460): predicted daily sales for shop away from a cycling route (Cycling-route proximity = 0) when sunshine = 0.",
+      "Sunshine coefficient (70): when cycling-route proximity = 0 (shop away from a cycling route), a one-unit increase in sunshine changes predicted daily sales by 70 outcome units.",
+      "Cycling-route proximity coefficient (180): at sunshine = 0, predicted daily sales for shop near a cycling route is 180 units higher than for shop away from a cycling route. With an interaction, this group difference is not constant across values of sunshine.",
+      "Interaction coefficient (25): the sunshine slope for shop near a cycling route is 25 units higher per predictor unit than the reference-group slope. The comparison-group slope is 70 + (25) = 95.",
+      "Group-specific equations: Cycling-route proximity = 0: predicted daily sales = 460 + (70 × Sunshine). Cycling-route proximity = 1: predicted daily sales = 640 + (95 × Sunshine). The comparison-minus-reference gap at Sunshine = X is 180 + (25 × X)."
+    ],
+    "modelType": "interaction"
+  },
+  "REG020-P": {
+    "paragraphs": [
+      "Substitute Distance to work = 15 and Public transport = 1 into this question’s model:",
+      "Predicted one-way commute = 6 + (1.4 × 15) + (12 × 1) = 39.00."
+    ],
+    "modelType": "prediction"
+  },
+  "REG020-S": {
+    "paragraphs": [
+      "The reference group is employee driving a car (Public transport = 0). The comparison group is employee using public transport (Public transport = 1).",
+      "The model predicts one-way commute to be 10 units higher for employee using public transport than for employee driving a car, on average.",
+      "Predicted one-way commute is 32 for the reference group and 42 for the comparison group, in the stated units (one-way commute (minutes))."
+    ],
+    "modelType": "dummy"
+  },
+  "REG020-Q": {
+    "paragraphs": [
+      "The squared term’s p-value is 0.23, which is above or equal to 0.05. At the 5% significance level, the squared term is not statistically significant. This test does not provide sufficient evidence that the relationship between distance to work and one-way commute is nonlinear. A linear model is the simpler choice based on this test; it does not prove that the relationship is exactly linear."
+    ],
+    "modelType": "quadratic"
+  },
+  "REG020-I": {
+    "paragraphs": [
+      "Intercept (5): predicted one-way commute for employee driving a car (Public transport = 0) when distance to work = 0.",
+      "Distance to work coefficient (1.2): when public transport = 0 (employee driving a car), a one-unit increase in distance to work changes predicted one-way commute by 1.2 outcome units.",
+      "Public transport coefficient (8): at distance to work = 0, predicted one-way commute for employee using public transport is 8 units higher than for employee driving a car. With an interaction, this group difference is not constant across values of distance to work.",
+      "Interaction coefficient (0.35): the distance to work slope for employee using public transport is 0.35 units higher per predictor unit than the reference-group slope. The comparison-group slope is 1.2 + (0.35) = 1.55.",
+      "Group-specific equations: Public transport = 0: predicted one-way commute = 5 + (1.2 × Distance to work). Public transport = 1: predicted one-way commute = 13 + (1.55 × Distance to work). The comparison-minus-reference gap at Distance to work = X is 8 + (0.35 × X).",
+      "Zero lies outside the stated range for distance to work, so the intercept and group difference at zero have limited practical interpretation."
+    ],
+    "modelType": "interaction"
+  },
+  "REG021-P": {
+    "paragraphs": [
+      "Substitute Oven operating time = 10 and Efficient oven = 1 into this question’s model:",
+      "Predicted daily energy cost = 25 + (18 × 10) + (-20 × 1) = 185.00."
+    ],
+    "modelType": "prediction"
+  },
+  "REG021-S": {
+    "paragraphs": [
+      "In this single-predictor model, a one-unit increase in oven operating time is associated with predicted daily energy cost being 16 units higher, on average."
+    ],
+    "modelType": "continuous"
+  },
+  "REG021-Q": {
+    "paragraphs": [
+      "The squared term’s p-value is 0.001, which is below 0.05. At the 5% significance level, the squared term is statistically significant. This is evidence that the relationship between oven operating time and daily energy cost is nonlinear."
+    ],
+    "modelType": "quadratic"
+  },
+  "REG021-I": {
+    "paragraphs": [
+      "Intercept (32): predicted daily energy cost for bakery with a conventional oven (Efficient oven = 0) when oven operating time = 0.",
+      "Oven operating time coefficient (20): when efficient oven = 0 (bakery with a conventional oven), a one-unit increase in oven operating time changes predicted daily energy cost by 20 outcome units.",
+      "Efficient oven coefficient (-10): at oven operating time = 0, predicted daily energy cost for bakery with an efficient oven is 10 units lower than for bakery with a conventional oven. With an interaction, this group difference is not constant across values of oven operating time.",
+      "Interaction coefficient (-4): the oven operating time slope for bakery with an efficient oven is 4 units lower per predictor unit than the reference-group slope. The comparison-group slope is 20 + (-4) = 16.",
+      "Group-specific equations: Efficient oven = 0: predicted daily energy cost = 32 + (20 × Oven operating time). Efficient oven = 1: predicted daily energy cost = 22 + (16 × Oven operating time). The comparison-minus-reference gap at Oven operating time = X is -10 + (-4 × X).",
+      "Zero lies outside the stated range for oven operating time, so the intercept and group difference at zero have limited practical interpretation."
+    ],
+    "modelType": "interaction"
+  },
+  "REG022-P": {
+    "paragraphs": [
+      "Substitute Monthly subscription fee = 20 and Priority support = 0 into this question’s model:",
+      "Predicted retention rate = 92 + (-1 × 20) + (6 × 0) = 72.00."
+    ],
+    "modelType": "prediction"
+  },
+  "REG022-S": {
+    "paragraphs": [
+      "The reference group is subscription with standard support (Priority support = 0). The comparison group is subscription with priority support (Priority support = 1).",
+      "The model predicts retention rate to be 5 percentage points higher for subscription with priority support than for subscription with standard support, on average.",
+      "Predicted retention rate is 72 for the reference group and 77 for the comparison group, in the stated units (retention rate (percentage points, on a 0–100 scale))."
+    ],
+    "modelType": "dummy"
+  },
+  "REG022-Q": {
+    "paragraphs": [
+      "The squared term’s p-value is 0.067, which is above or equal to 0.05. At the 5% significance level, the squared term is not statistically significant. This test does not provide sufficient evidence that the relationship between monthly subscription fee and retention rate is nonlinear. A linear model is the simpler choice based on this test; it does not prove that the relationship is exactly linear."
+    ],
+    "modelType": "quadratic"
+  },
+  "REG022-I": {
+    "paragraphs": [
+      "Intercept (90): predicted retention rate for subscription with standard support (Priority support = 0) when monthly subscription fee = 0.",
+      "Monthly subscription fee coefficient (-0.9): when priority support = 0 (subscription with standard support), a one-unit increase in monthly subscription fee changes predicted retention rate by -0.9 percentage points.",
+      "Priority support coefficient (8): at monthly subscription fee = 0, predicted retention rate for subscription with priority support is 8 percentage points higher than for subscription with standard support. With an interaction, this group difference is not constant across values of monthly subscription fee.",
+      "Interaction coefficient (-0.12): the monthly subscription fee slope for subscription with priority support is 0.12 percentage points lower per predictor unit than the reference-group slope. The comparison-group slope is -0.9 + (-0.12) = -1.02.",
+      "Group-specific equations: Priority support = 0: predicted retention rate = 90 + (-0.9 × Monthly subscription fee). Priority support = 1: predicted retention rate = 98 + (-1.02 × Monthly subscription fee). The comparison-minus-reference gap at Monthly subscription fee = X is 8 + (-0.12 × X).",
+      "Zero lies outside the stated range for monthly subscription fee, so the intercept and group difference at zero have limited practical interpretation."
+    ],
+    "modelType": "interaction"
+  },
+  "REG023-P": {
+    "paragraphs": [
+      "Substitute Trip distance = 12 and Night-time trip = 1 into this question’s model:",
+      "Predicted trip fare = 4 + (2.1 × 12) + (5 × 1) = 34.20."
+    ],
+    "modelType": "prediction"
+  },
+  "REG023-S": {
+    "paragraphs": [
+      "In this single-predictor model, a one-unit increase in trip distance is associated with predicted trip fare being 2 units higher, on average."
+    ],
+    "modelType": "continuous"
+  },
+  "REG023-Q": {
+    "paragraphs": [
+      "The squared term’s p-value is 0.082, which is above or equal to 0.05. At the 5% significance level, the squared term is not statistically significant. This test does not provide sufficient evidence that the relationship between trip distance and trip fare is nonlinear. A linear model is the simpler choice based on this test; it does not prove that the relationship is exactly linear."
+    ],
+    "modelType": "quadratic"
+  },
+  "REG023-I": {
+    "paragraphs": [
+      "Intercept (4.5): predicted trip fare for daytime trip (Night-time trip = 0) when trip distance = 0.",
+      "Trip distance coefficient (2): when night-time trip = 0 (daytime trip), a one-unit increase in trip distance changes predicted trip fare by 2 outcome units.",
+      "Night-time trip coefficient (3): at trip distance = 0, predicted trip fare for night-time trip is 3 units higher than for daytime trip. With an interaction, this group difference is not constant across values of trip distance.",
+      "Interaction coefficient (0.25): the trip distance slope for night-time trip is 0.25 units higher per predictor unit than the reference-group slope. The comparison-group slope is 2 + (0.25) = 2.25.",
+      "Group-specific equations: Night-time trip = 0: predicted trip fare = 4.5 + (2 × Trip distance). Night-time trip = 1: predicted trip fare = 7.5 + (2.25 × Trip distance). The comparison-minus-reference gap at Trip distance = X is 3 + (0.25 × X).",
+      "Zero lies outside the stated range for trip distance, so the intercept and group difference at zero have limited practical interpretation."
+    ],
+    "modelType": "interaction"
+  },
+  "REG024-P": {
+    "paragraphs": [
+      "Substitute Weekly items sold = 600 and Fitting advice = 0 into this question’s model:",
+      "Predicted weekly returned items = 8 + (0.07 × 600) + (-6 × 0) = 50.00."
+    ],
+    "modelType": "prediction"
+  },
+  "REG024-S": {
+    "paragraphs": [
+      "The reference group is store without fitting advice (Fitting advice = 0). The comparison group is store offering fitting advice (Fitting advice = 1).",
+      "The model predicts weekly returned items to be 7 units lower for store offering fitting advice than for store without fitting advice, on average.",
+      "Predicted weekly returned items is 40 for the reference group and 33 for the comparison group, in the stated units (weekly returned items (items per week))."
+    ],
+    "modelType": "dummy"
+  },
+  "REG024-Q": {
+    "paragraphs": [
+      "The squared term’s p-value is 0.028, which is below 0.05. At the 5% significance level, the squared term is statistically significant. This is evidence that the relationship between weekly items sold and weekly returned items is nonlinear."
+    ],
+    "modelType": "quadratic"
+  },
+  "REG024-I": {
+    "paragraphs": [
+      "Intercept (10): predicted weekly returned items for store without fitting advice (Fitting advice = 0) when weekly items sold = 0.",
+      "Weekly items sold coefficient (0.08): when fitting advice = 0 (store without fitting advice), a one-unit increase in weekly items sold changes predicted weekly returned items by 0.08 outcome units.",
+      "Fitting advice coefficient (-3): at weekly items sold = 0, predicted weekly returned items for store offering fitting advice is 3 units lower than for store without fitting advice. With an interaction, this group difference is not constant across values of weekly items sold.",
+      "Interaction coefficient (-0.025): the weekly items sold slope for store offering fitting advice is 0.025 units lower per predictor unit than the reference-group slope. The comparison-group slope is 0.08 + (-0.025) = 0.055.",
+      "Group-specific equations: Fitting advice = 0: predicted weekly returned items = 10 + (0.08 × Weekly items sold). Fitting advice = 1: predicted weekly returned items = 7 + (0.055 × Weekly items sold). The comparison-minus-reference gap at Weekly items sold = X is -3 + (-0.025 × X).",
+      "Zero lies outside the stated range for weekly items sold, so the intercept and group difference at zero have limited practical interpretation."
+    ],
+    "modelType": "interaction"
+  },
+  "REG025-P": {
+    "paragraphs": [
+      "Substitute Appointment length = 45 and Specialist clinic = 1 into this question’s model:",
+      "Predicted appointment cost = 35 + (2.4 × 45) + (60 × 1) = 203.00."
+    ],
+    "modelType": "prediction"
+  },
+  "REG025-S": {
+    "paragraphs": [
+      "In this single-predictor model, a one-unit increase in appointment length is associated with predicted appointment cost being 2.2 units higher, on average."
+    ],
+    "modelType": "continuous"
+  },
+  "REG025-Q": {
+    "paragraphs": [
+      "The squared term’s p-value is 0.008, which is below 0.05. At the 5% significance level, the squared term is statistically significant. This is evidence that the relationship between appointment length and appointment cost is nonlinear."
+    ],
+    "modelType": "quadratic"
+  },
+  "REG025-I": {
+    "paragraphs": [
+      "Intercept (40): predicted appointment cost for appointment at a general clinic (Specialist clinic = 0) when appointment length = 0.",
+      "Appointment length coefficient (2.1): when specialist clinic = 0 (appointment at a general clinic), a one-unit increase in appointment length changes predicted appointment cost by 2.1 outcome units.",
+      "Specialist clinic coefficient (35): at appointment length = 0, predicted appointment cost for appointment at a specialist clinic is 35 units higher than for appointment at a general clinic. With an interaction, this group difference is not constant across values of appointment length.",
+      "Interaction coefficient (0.6): the appointment length slope for appointment at a specialist clinic is 0.6 units higher per predictor unit than the reference-group slope. The comparison-group slope is 2.1 + (0.6) = 2.7.",
+      "Group-specific equations: Specialist clinic = 0: predicted appointment cost = 40 + (2.1 × Appointment length). Specialist clinic = 1: predicted appointment cost = 75 + (2.7 × Appointment length). The comparison-minus-reference gap at Appointment length = X is 35 + (0.6 × X).",
+      "Zero lies outside the stated range for appointment length, so the intercept and group difference at zero have limited practical interpretation."
+    ],
+    "modelType": "interaction"
+  },
+  "REG026-P": {
+    "paragraphs": [
+      "Substitute Temperature = 25 and Main-stage proximity = 0 into this question’s model:",
+      "Predicted drinks sold = 100 + (18 × 25) + (160 × 0) = 550.00."
+    ],
+    "modelType": "prediction"
+  },
+  "REG026-S": {
+    "paragraphs": [
+      "The reference group is stall away from the main stage (Main-stage proximity = 0). The comparison group is stall near the main stage (Main-stage proximity = 1).",
+      "The model predicts drinks sold to be 140 units higher for stall near the main stage than for stall away from the main stage, on average.",
+      "Predicted drinks sold is 470 for the reference group and 610 for the comparison group, in the stated units (drinks sold (drinks per hour))."
+    ],
+    "modelType": "dummy"
+  },
+  "REG026-Q": {
+    "paragraphs": [
+      "The squared term’s p-value is 0.004, which is below 0.05. At the 5% significance level, the squared term is statistically significant. This is evidence that the relationship between temperature and drinks sold is nonlinear."
+    ],
+    "modelType": "quadratic"
+  },
+  "REG026-I": {
+    "paragraphs": [
+      "Intercept (110): predicted drinks sold for stall away from the main stage (Main-stage proximity = 0) when temperature = 0.",
+      "Temperature coefficient (15): when main-stage proximity = 0 (stall away from the main stage), a one-unit increase in temperature changes predicted drinks sold by 15 outcome units.",
+      "Main-stage proximity coefficient (90): at temperature = 0, predicted drinks sold for stall near the main stage is 90 units higher than for stall away from the main stage. With an interaction, this group difference is not constant across values of temperature.",
+      "Interaction coefficient (4): the temperature slope for stall near the main stage is 4 units higher per predictor unit than the reference-group slope. The comparison-group slope is 15 + (4) = 19.",
+      "Group-specific equations: Main-stage proximity = 0: predicted drinks sold = 110 + (15 × Temperature). Main-stage proximity = 1: predicted drinks sold = 200 + (19 × Temperature). The comparison-minus-reference gap at Temperature = X is 90 + (4 × X).",
+      "Zero lies outside the stated range for temperature, so the intercept and group difference at zero have limited practical interpretation."
+    ],
+    "modelType": "interaction"
+  },
+  "REG027-P": {
+    "paragraphs": [
+      "Substitute Laptop age = 3 and Premium brand = 1 into this question’s model:",
+      "Predicted resale value = 1000 + (-120 × 3) + (250 × 1) = 890.00."
+    ],
+    "modelType": "prediction"
+  },
+  "REG027-S": {
+    "paragraphs": [
+      "In this single-predictor model, a one-unit increase in laptop age is associated with predicted resale value being 130 units lower, on average."
+    ],
+    "modelType": "continuous"
+  },
+  "REG027-Q": {
+    "paragraphs": [
+      "The squared term’s p-value is 0.115, which is above or equal to 0.05. At the 5% significance level, the squared term is not statistically significant. This test does not provide sufficient evidence that the relationship between laptop age and resale value is nonlinear. A linear model is the simpler choice based on this test; it does not prove that the relationship is exactly linear."
+    ],
+    "modelType": "quadratic"
+  },
+  "REG027-I": {
+    "paragraphs": [
+      "Intercept (1050): predicted resale value for laptop from a standard brand (Premium brand = 0) when laptop age = 0.",
+      "Laptop age coefficient (-130): when premium brand = 0 (laptop from a standard brand), a one-unit increase in laptop age changes predicted resale value by -130 outcome units.",
+      "Premium brand coefficient (300): at laptop age = 0, predicted resale value for laptop from a premium brand is 300 units higher than for laptop from a standard brand. With an interaction, this group difference is not constant across values of laptop age.",
+      "Interaction coefficient (-20): the laptop age slope for laptop from a premium brand is 20 units lower per predictor unit than the reference-group slope. The comparison-group slope is -130 + (-20) = -150.",
+      "Group-specific equations: Premium brand = 0: predicted resale value = 1050 + (-130 × Laptop age). Premium brand = 1: predicted resale value = 1350 + (-150 × Laptop age). The comparison-minus-reference gap at Laptop age = X is 300 + (-20 × X)."
+    ],
+    "modelType": "interaction"
+  },
+  "REG028-P": {
+    "paragraphs": [
+      "Substitute Property area = 100 and Deep cleaning = 1 into this question’s model:",
+      "Predicted service cost = 30 + (1.2 × 100) + (70 × 1) = 220.00."
+    ],
+    "modelType": "prediction"
+  },
+  "REG028-S": {
+    "paragraphs": [
+      "The reference group is visit including standard cleaning (Deep cleaning = 0). The comparison group is visit including deep cleaning (Deep cleaning = 1).",
+      "The model predicts service cost to be 65 units higher for visit including deep cleaning than for visit including standard cleaning, on average.",
+      "Predicted service cost is 160 for the reference group and 225 for the comparison group, in the stated units (service cost (EUR per visit))."
+    ],
+    "modelType": "dummy"
+  },
+  "REG028-Q": {
+    "paragraphs": [
+      "The squared term’s p-value is 0.31, which is above or equal to 0.05. At the 5% significance level, the squared term is not statistically significant. This test does not provide sufficient evidence that the relationship between property area and service cost is nonlinear. A linear model is the simpler choice based on this test; it does not prove that the relationship is exactly linear."
+    ],
+    "modelType": "quadratic"
+  },
+  "REG028-I": {
+    "paragraphs": [
+      "Intercept (32): predicted service cost for visit including standard cleaning (Deep cleaning = 0) when property area = 0.",
+      "Property area coefficient (1.1): when deep cleaning = 0 (visit including standard cleaning), a one-unit increase in property area changes predicted service cost by 1.1 outcome units.",
+      "Deep cleaning coefficient (40): at property area = 0, predicted service cost for visit including deep cleaning is 40 units higher than for visit including standard cleaning. With an interaction, this group difference is not constant across values of property area.",
+      "Interaction coefficient (0.3): the property area slope for visit including deep cleaning is 0.3 units higher per predictor unit than the reference-group slope. The comparison-group slope is 1.1 + (0.3) = 1.4.",
+      "Group-specific equations: Deep cleaning = 0: predicted service cost = 32 + (1.1 × Property area). Deep cleaning = 1: predicted service cost = 72 + (1.4 × Property area). The comparison-minus-reference gap at Property area = X is 40 + (0.3 × X).",
+      "Zero lies outside the stated range for property area, so the intercept and group difference at zero have limited practical interpretation."
+    ],
+    "modelType": "interaction"
+  },
+  "REG029-P": {
+    "paragraphs": [
+      "Substitute Customers arriving = 40 and Extra service desk = 0 into this question’s model:",
+      "Predicted average waiting time = 3 + (0.25 × 40) + (-2 × 0) = 13.00."
+    ],
+    "modelType": "prediction"
+  },
+  "REG029-S": {
+    "paragraphs": [
+      "In this single-predictor model, a one-unit increase in customers arriving is associated with predicted average waiting time being 0.22 units higher, on average."
+    ],
+    "modelType": "continuous"
+  },
+  "REG029-Q": {
+    "paragraphs": [
+      "The squared term’s p-value is 0.043, which is below 0.05. At the 5% significance level, the squared term is statistically significant. This is evidence that the relationship between customers arriving and average waiting time is nonlinear."
+    ],
+    "modelType": "quadratic"
+  },
+  "REG029-I": {
+    "paragraphs": [
+      "Intercept (4): predicted average waiting time for branch without an extra service desk (Extra service desk = 0) when customers arriving = 0.",
+      "Customers arriving coefficient (0.28): when extra service desk = 0 (branch without an extra service desk), a one-unit increase in customers arriving changes predicted average waiting time by 0.28 outcome units.",
+      "Extra service desk coefficient (-1): at customers arriving = 0, predicted average waiting time for branch with an extra service desk is 1 units lower than for branch without an extra service desk. With an interaction, this group difference is not constant across values of customers arriving.",
+      "Interaction coefficient (-0.08): the customers arriving slope for branch with an extra service desk is 0.08 units lower per predictor unit than the reference-group slope. The comparison-group slope is 0.28 + (-0.08) = 0.2.",
+      "Group-specific equations: Extra service desk = 0: predicted average waiting time = 4 + (0.28 × Customers arriving). Extra service desk = 1: predicted average waiting time = 3 + (0.2 × Customers arriving). The comparison-minus-reference gap at Customers arriving = X is -1 + (-0.08 × X).",
+      "Zero lies outside the stated range for customers arriving, so the intercept and group difference at zero have limited practical interpretation."
+    ],
+    "modelType": "interaction"
+  },
+  "REG030-P": {
+    "paragraphs": [
+      "Substitute Daily desk price = 25 and Train-station proximity = 1 into this question’s model:",
+      "Predicted occupied desks = 95 + (-1.5 × 25) + (12 × 1) = 69.50."
+    ],
+    "modelType": "prediction"
+  },
+  "REG030-S": {
+    "paragraphs": [
+      "The reference group is workspace away from a train station (Train-station proximity = 0). The comparison group is workspace near a train station (Train-station proximity = 1).",
+      "The model predicts occupied desks to be 10 units higher for workspace near a train station than for workspace away from a train station, on average.",
+      "Predicted occupied desks is 52 for the reference group and 62 for the comparison group, in the stated units (occupied desks (desks per day))."
+    ],
+    "modelType": "dummy"
+  },
+  "REG030-Q": {
+    "paragraphs": [
+      "The squared term’s p-value is 0.036, which is below 0.05. At the 5% significance level, the squared term is statistically significant. This is evidence that the relationship between daily desk price and occupied desks is nonlinear."
+    ],
+    "modelType": "quadratic"
+  },
+  "REG030-I": {
+    "paragraphs": [
+      "Intercept (98): predicted occupied desks for workspace away from a train station (Train-station proximity = 0) when daily desk price = 0.",
+      "Daily desk price coefficient (-1.6): when train-station proximity = 0 (workspace away from a train station), a one-unit increase in daily desk price changes predicted occupied desks by -1.6 outcome units.",
+      "Train-station proximity coefficient (18): at daily desk price = 0, predicted occupied desks for workspace near a train station is 18 units higher than for workspace away from a train station. With an interaction, this group difference is not constant across values of daily desk price.",
+      "Interaction coefficient (-0.2): the daily desk price slope for workspace near a train station is 0.2 units lower per predictor unit than the reference-group slope. The comparison-group slope is -1.6 + (-0.2) = -1.8.",
+      "Group-specific equations: Train-station proximity = 0: predicted occupied desks = 98 + (-1.6 × Daily desk price). Train-station proximity = 1: predicted occupied desks = 116 + (-1.8 × Daily desk price). The comparison-minus-reference gap at Daily desk price = X is 18 + (-0.2 × X).",
+      "Zero lies outside the stated range for daily desk price, so the intercept and group difference at zero have limited practical interpretation."
+    ],
+    "modelType": "interaction"
+  }
+}

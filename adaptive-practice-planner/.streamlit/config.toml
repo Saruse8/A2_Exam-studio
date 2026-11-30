@@ -1,0 +1,27 @@
+[theme]
+font = "sans serif"
+
+# Palette: Tailwind zinc (neutral greys) + teal – close to the green of the
+# course's Exam Studio and readable in light and dark mode.
+# Switch light/dark in the menu at the top right (⋮ → Settings).
+[theme.light]
+primaryColor = "#0f766e"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f4f4f5"
+textColor = "#18181b"
+borderColor = "#e4e4e7"
+linkColor = "#0f766e"
+blueColor = "#0d9488"
+
+[theme.dark]
+primaryColor = "#0d9488"
+backgroundColor = "#18181b"
+secondaryBackgroundColor = "#27272a"
+textColor = "#f4f4f5"
+borderColor = "#3f3f46"
+linkColor = "#5eead4"
+blueColor = "#2dd4bf"
+
+[client]
+toolbarMode = "viewer"
+showSidebarNavigation = false
