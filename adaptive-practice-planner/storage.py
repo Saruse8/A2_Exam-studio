@@ -71,6 +71,30 @@ class LocalBackend:
         temporary.replace(path)
 
 
+class StorageError(requests.RequestException):
+    """Saved data cannot be read or written; the text is safe to show."""
+
+
+def _check(response):
+    """Raise a StorageError that says what to check (never the key)."""
+    if response.ok:
+        return
+    hints = {
+        401: "the SUPABASE_KEY is not valid for this project",
+        403: "the SUPABASE_KEY must be the secret (service_role) key, and the "
+             "table needs the grant from supabase_setup.sql",
+        404: "the table user_data or the SUPABASE_URL was not found",
+    }
+    hint = hints.get(response.status_code, "unexpected answer")
+    try:
+        code = response.json().get("code") or ""
+    except ValueError:
+        code = ""
+    raise StorageError(
+        f"Supabase error {response.status_code} {code}".strip() + f": {hint}."
+    )
+
+
 class SupabaseBackend:
     """Table user_data(user_id text, name text, data jsonb, updated_at
     timestamptz, primary key (user_id, name)) via the REST API.
@@ -80,12 +104,14 @@ class SupabaseBackend:
     """
 
     def __init__(self, url, key):
-        self.url = url.rstrip("/") + "/rest/v1/user_data"
-        self.headers = {
-            "apikey": key,
-            "Authorization": f"Bearer {key}",
-            "Content-Type": "application/json",
-        }
+        base = url.strip().rstrip("/").removesuffix("/rest/v1")
+        key = key.strip()
+        self.url = base + "/rest/v1/user_data"
+        self.headers = {"apikey": key, "Content-Type": "application/json"}
+        # New keys (sb_secret_…) are not tokens; only the old JWT keys
+        # also go into the Authorization header.
+        if not key.startswith("sb_"):
+            self.headers["Authorization"] = f"Bearer {key}"
 
     def get(self, user_id, name):
         response = requests.get(
@@ -95,7 +121,7 @@ class SupabaseBackend:
                     "select": "data"},
             timeout=TIMEOUT,
         )
-        response.raise_for_status()
+        _check(response)
         rows = response.json()
         return rows[0]["data"] if rows else None
 
@@ -113,7 +139,7 @@ class SupabaseBackend:
             }]),
             timeout=TIMEOUT,
         )
-        response.raise_for_status()
+        _check(response)
 
 
 class GuestBackend:

@@ -3,6 +3,7 @@
 import html
 import re
 
+import requests
 import streamlit as st
 
 import storage
@@ -36,8 +37,15 @@ def _sync_google_user():
     email, name = _google_identity()
     if not email:
         return
-    user_id = storage.ensure_google_account(email, name)
-    storage.log_in(user_id)
+    try:
+        user_id = storage.ensure_google_account(email, name)
+        storage.log_in(user_id)
+    except requests.RequestException as error:
+        st.error(
+            "You are logged in with Google, but your saved progress cannot "
+            f"be opened right now. {error} You can practise without an "
+            "account in the meantime."
+        )
 
 
 def _google_identity():
