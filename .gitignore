@@ -47,3 +47,6 @@ zaloha_*.xlsx
 
 # Second copy of the course materials (identical to data/, only for checking)
 /materials/
+
+# Text for the submission
+/Odstavec_vylepseni.txt
