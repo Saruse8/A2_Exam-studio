@@ -119,6 +119,8 @@ def render_login():
             icon=":material/warning:",
         )
         _render_pin_login()
+    st.caption("[Privacy](https://exam-studio-saruse8.streamlit.app/?page=privacy)"
+               " – what the app stores and why.")
     return False
 
 

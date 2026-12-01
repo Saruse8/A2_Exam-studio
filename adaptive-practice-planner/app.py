@@ -8,6 +8,7 @@ from attempt_log import migrate_results, record_new_attempts
 from auth_ui import render_account_bar, render_login
 from dataset_ui import file_bytes, render_context, render_downloads
 from exam_flow import DI_EXAM, DM_EXAM
+from privacy import privacy_requested, render_privacy
 from question_help import (
     help_note,
     render_di_help,
@@ -38,6 +39,11 @@ def load_questions():
         return json.load(f)
 
 questions = load_questions()
+
+# The privacy page is open to everyone, without logging in.
+if privacy_requested():
+    render_privacy()
+    st.stop()
 
 # Every student logs in (name + PIN); all their data is stored per user
 # (see storage.py).
